@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-26",
+  "sprint": {
+    "duree_totale_s": 200,
+    "nb_stories": 12,
+    "stories": [
+      {
+        "theme": "Politique",
+        "titre": "Le budget 2027 est adopté",
+        "texte": "Le 18 décembre, le Parlement a définitivement adopté les budgets de l’État et de la Sécu. Le gouvernement a utilisé sept fois le 49.3, qui permet de faire passer un texte sans vote.",
+        "et_alors": "La France commence 2027 avec un vrai budget, sans loi d’urgence.",
+        "source": "LCP",
+        "chiffre": "7×",
+        "legende": "le 49.3 utilisé pour faire passer le budget"
+      },
+      {
+        "theme": "Politique",
+        "titre": "Présidentielle : 11 ou 18 avril ?",
+        "texte": "Le 1er tour est prévu le 18 avril, mais une majorité de partis demande de voter une semaine plus tôt, les 11 et 25 avril. Emmanuel Macron doit trancher.",
+        "et_alors": "La date officielle doit être fixée avant fin janvier.",
+        "source": "AFP",
+        "chiffre": "11 ou 18",
+        "legende": "avril : le jour du 1er tour reste à fixer"
+      },
+      {
+        "theme": "Économie",
+        "titre": "Objectif : 5 % de déficit en 2027",
+        "texte": "En 2027, l’État prévoit de dépenser 5 % de plus que ce qu’il gagne, contre 5,4 % en 2026.",
+        "et_alors": "Le déficit baisse, mais la dette continue de monter.",
+        "source": "Euronews",
+        "chiffre": "5 %",
+        "legende": "de déficit visé en 2027, contre 5,4 % en 2026"
+      },
+      {
+        "theme": "Économie",
+        "titre": "L’électricité crée des emplois",
+        "texte": "Le secteur de l’énergie embauche plus vite que le reste de l’économie, selon l’Agence internationale de l’énergie. Mais il manque de bras.",
+        "et_alors": "Ce manque de main-d’œuvre pourrait faire monter les factures.",
+        "source": "Euronews",
+        "chiffre": "⚡",
+        "legende": "l’énergie recrute plus vite que le reste de l’économie"
+      },
+      {
+        "theme": "Sciences",
+        "titre": "Des microplastiques chez tous les enfants testés",
+        "texte": "Une étude de Stanford a trouvé des microplastiques dans toutes les amygdales d’enfants analysées.",
+        "et_alors": "Les microplastiques sont partout, jusque dans notre corps.",
+        "source": "Euronews",
+        "chiffre": "100 %",
+        "legende": "des amygdales d’enfants testées contenaient des microplastiques"
+      },
+      {
+        "theme": "Sciences",
+        "titre": "Starlink dans le viseur de la Russie ?",
+        "texte": "Des services de renseignement soupçonnent la Russie de préparer une arme pour viser les satellites Starlink, utilisés par l’Ukraine.",
+        "et_alors": "L’espace devient aussi un terrain de conflit.",
+        "source": "Associated Press",
+        "chiffre": "🛰️",
+        "legende": "des satellites devenus une cible stratégique"
+      },
+      {
+        "theme": "Santé",
+        "titre": "Ebola : la pire épidémie de l’histoire de la RDC",
+        "texte": "En République démocratique du Congo, l’épidémie d’Ebola a dépassé les 13 000 cas.",
+        "et_alors": "Ebola se transmet par contact avec les fluides d’un malade.",
+        "source": "Euronews",
+        "chiffre": "13 000",
+        "legende": "cas d’Ebola en RDC, un record dans le pays"
+      },
+      {
+        "theme": "Santé",
+        "titre": "Gaza : l’alerte sanitaire monte",
+        "texte": "De fortes pluies ont inondé 206 camps de déplacés le 17 décembre. Les familles tentent de sauver leurs affaires.",
+        "et_alors": "L’eau stagnante fait craindre des maladies.",
+        "source": "Euronews",
+        "chiffre": "206",
+        "legende": "camps de déplacés inondés à Gaza le 17 décembre"
+      },
+      {
+        "theme": "Culture",
+        "titre": "Mika Ninagawa au Grand Palais",
+        "texte": "L’univers pop et coloré de l’artiste japonaise est à découvrir à Paris jusqu’au 21 mars 2027. Une première en Europe.",
+        "et_alors": "Une grande expo à voir pendant les fêtes.",
+        "source": "Sortiraparis",
+        "chiffre": "1re",
+        "legende": "grande expo de Mika Ninagawa en Europe"
+      },
+      {
+        "theme": "Culture",
+        "titre": "Un concert à 360° à La Villette",
+        "texte": "Jusqu’au 21 février, Alcôv installe une salle ronde de 25 mètres où la musique vient de partout autour de toi.",
+        "et_alors": "Une nouvelle façon d’écouter de la musique.",
+        "source": "Sortiraparis",
+        "chiffre": "360°",
+        "legende": "une salle où le son vient de partout"
+      },
+      {
+        "theme": "Sport",
+        "titre": "Ligue 1 : l’OM gagne à Lyon",
+        "texte": "Marseille s’est imposé 2-1 sur le terrain de Lyon le 13 décembre.",
+        "et_alors": "Marseille repart de Lyon avec les 3 points.",
+        "source": "PSG.fr",
+        "chiffre": "2-1",
+        "legende": "l’OM s’impose sur la pelouse de Lyon"
+      },
+      {
+        "theme": "Sport",
+        "titre": "Derby parisien : le PSG l’emporte",
+        "texte": "Le 12 décembre au Parc des Princes, le PSG a battu le Paris FC 2-0.",
+        "et_alors": "Le PSG s’impose dans le derby de la capitale.",
+        "source": "PSG.fr",
+        "chiffre": "2-0",
+        "legende": "le PSG remporte le derby de Paris"
+      }
+    ]
+  },
+  "pres_de_chez_toi": {
+    "ville": "Paris",
+    "infos": [
+      {
+        "rubrique": "TRANSPORTS",
+        "badge": "C",
+        "titre": "RER C coupé vers Austerlitz",
+        "quand": "Dimanche 27 décembre, en soirée",
+        "ou": "Entre Dourdan ou Saint-Martin-d’Étampes et Paris Austerlitz",
+        "texte": "Dimanche soir, les trains du RER C ne circuleront pas entre le sud de l’Essonne et la gare d’Austerlitz, à cause de travaux.",
+        "points": [
+          "Deux branches touchées : celle de Dourdan et celle de Saint-Martin-d’Étampes.",
+          "Des bus de remplacement sont prévus.",
+          "Pense à vérifier ton trajet avant de partir."
+        ],
+        "source": "Bonjour RATP",
+        "url": "https://www.bonjour-ratp.fr/actualites/articles/bulletin-travaux-26-decembre/"
+      },
+      {
+        "rubrique": "TRANSPORTS",
+        "badge": "12",
+        "titre": "Travaux sur la ligne 12",
+        "quand": "Du 3 janvier au 24 mars 2027",
+        "ou": "Ligne 12 du métro",
+        "texte": "La RATP prévoit des fermetures sur la ligne 12 pendant près de trois mois pour des travaux.",
+        "points": [
+          "Les fermetures commencent le 3 janvier.",
+          "Les dates et tronçons exacts sont détaillés par la RATP.",
+          "Prévois un autre itinéraire les jours concernés."
+        ],
+        "source": "RATP",
+        "url": "https://www.ratp.fr/les-travaux-en-cours-et-a-venir"
+      },
+      {
+        "rubrique": "SORTIES",
+        "badge": "🎤",
+        "titre": "Le Roi Soleil au Dôme de Paris",
+        "quand": "Du 19 décembre au 17 janvier",
+        "ou": "Dôme de Paris (15e)",
+        "texte": "La comédie musicale revient sur scène à Paris pendant les fêtes.",
+        "points": [
+          "Une comédie musicale de Dove Attia et Kamel Ouali.",
+          "Les représentations s’arrêtent le 17 janvier."
+        ],
+        "source": "Sortiraparis",
+        "url": "https://www.sortiraparis.com/en/news/in-paris/guides/53380-things-to-do-this-week-december-14-20-2026-events-for-a-memorable-week-in-paris"
+      },
+      {
+        "rubrique": "SORTIES",
+        "badge": "✨",
+        "titre": "Les Nuits indiennes",
+        "quand": "Cet hiver",
+        "ou": "Jardin d’Acclimatation, bois de Boulogne",
+        "texte": "Le Jardin d’Acclimatation propose un parcours lumineux sur le thème de l’Inde.",
+        "points": [
+          "Une balade de nuit au milieu des illuminations.",
+          "Une sortie pensée pour les familles.",
+          "Dates et tarifs sur le site du Jardin."
+        ],
+        "source": "Sortiraparis",
+        "url": "https://www.sortiraparis.com/en/news/in-paris/guides/197147-what-to-do-in-december-2026-in-paris-and-ile-de-france-a-calendar-of-outings-and-activities-you-won-t-want-to-miss"
+      },
+      {
+        "rubrique": "MA VILLE",
+        "badge": "⚽",
+        "titre": "Paris Sport Vacances",
+        "quand": "Vacances de fin d’année",
+        "ou": "Dans tout Paris",
+        "texte": "La Ville de Paris organise des stages de sport pour les jeunes pendant les vacances.",
+        "points": [
+          "Les inscriptions sont ouvertes.",
+          "Elles se font sur le site de la Ville de Paris."
+        ],
+        "source": "Ville de Paris",
+        "url": "https://www.paris.fr/"
+      },
+      {
+        "rubrique": "MA VILLE",
+        "badge": "🍼",
+        "titre": "Collecte des Restos Bébés du Cœur",
+        "quand": "En ce moment",
+        "ou": "Dans tout Paris",
+        "texte": "Les Restos Bébés du Cœur collectent des produits pour les bébés des familles qu’ils aident.",
+        "points": [
+          "La Ville de Paris relaie l’appel aux dons.",
+          "L’association dit avoir plus que jamais besoin d’aide."
+        ],
+        "source": "Ville de Paris",
+        "url": "https://www.paris.fr/"
+      }
+    ]
+  },
+  "sourire": {
+    "bonnes_nouvelles": [
+      {
+        "categorie": "ANIMAUX",
+        "lieu": "Chester, Royaume-Uni",
+        "titre": "Un bébé rhinocéros fait ses premiers pas en public",
+        "texte": "Au zoo de Chester, un rhinocéros indien de deux mois s’est montré au public pour la première fois le 11 décembre. Le zoo cherche maintenant un nom pour lui.",
+        "source": "Euronews",
+        "photo": null
+      },
+      {
+        "categorie": "NATURE",
+        "lieu": "États-Unis",
+        "titre": "Le plus grand pont pour animaux sauvages est ouvert",
+        "texte": "Un immense passage au-dessus d’une route permet désormais aux animaux de traverser sans risque. C’est le plus grand du monde.",
+        "source": "Good Good Good",
+        "photo": null
+      },
+      {
+        "categorie": "OCÉANS",
+        "lieu": "Papouasie-Nouvelle-Guinée",
+        "titre": "200 000 km² d’océan protégés",
+        "texte": "La Papouasie-Nouvelle-Guinée a créé la plus grande aire marine protégée de son histoire, Western Manus. La pêche y sera totalement interdite.",
+        "source": "Presse-citron",
+        "photo": null
+      },
+      {
+        "categorie": "SOLIDARITÉ",
+        "lieu": "États-Unis",
+        "titre": "Moins de personnes à la rue",
+        "texte": "Aux États-Unis, le nombre de personnes sans domicile a baissé de 6,7 % en 2026, soit environ 47 000 personnes de moins.",
+        "source": "Presse-citron",
+        "photo": null
+      },
+      {
+        "categorie": "SANTÉ",
+        "lieu": "Monde",
+        "titre": "Le VIH recule dans le monde",
+        "texte": "Depuis 2010, les nouvelles infections au VIH ont baissé de 42 % et les décès liés au sida de 57 %, selon l’OMS.",
+        "source": "Presse-citron",
+        "photo": null
+      }
+    ]
+  },
+  "vu_par_les_medias": {
+    "sujets": [
+      {
+        "titre": "Le budget 2027 est adopté",
+        "faits_communs": [
+          "Les budgets de l’État et de la Sécu ont été adoptés le 18 décembre.",
+          "Le gouvernement a utilisé le 49.3, sans vote des députés.",
+          "Objectif : un déficit à 5 % en 2027, contre 5,4 % en 2026."
+        ],
+        "medias": [
+          {
+            "media": "LCP",
+            "type": "Chaîne parlementaire",
+            "angle": "Institutions",
+            "resume": "Raconte surtout la procédure : le rejet des dernières motions de censure, qui a rendu les deux budgets définitifs vendredi soir.",
+            "url": null
+          },
+          {
+            "media": "Euronews",
+            "type": "Média européen",
+            "angle": "Politique",
+            "resume": "Présente l’adoption comme une victoire politique pour Sébastien Lecornu, qui a réussi à faire passer son budget sans majorité.",
+            "url": null
+          },
+          {
+            "media": "Toute l’Europe",
+            "type": "Site d’info sur l’Europe",
+            "angle": "Économie",
+            "resume": "Insiste sur la façon de réduire le déficit : le budget compte surtout sur les impôts et les prélèvements.",
+            "url": null
+          },
+          {
+            "media": "Parlons Politique",
+            "type": "Site d’explication politique",
+            "angle": "Social",
+            "resume": "Se demande qui paiera les économies, et rappelle que le Conseil constitutionnel doit encore examiner les textes.",
+            "url": null
+          },
+          {
+            "media": "L’Étudiant",
+            "type": "Média éducation",
+            "angle": "Jeunes",
+            "resume": "Regarde ce que le budget change pour l’école et les études, notamment les mesures promises aux jeunes.",
+            "url": null
+          }
+        ]
+      }
+    ]
+  },
+  "pour_y_voir_clair": {
+    "question": "C’est quoi le 49.3 ?",
+    "lien_actu": "Utilisé 7 fois pour le budget 2027",
+    "en_une_phrase": "C’est un article de la Constitution qui permet au gouvernement de faire adopter un texte sans vote des députés.",
+    "etapes": [
+      {
+        "titre": "Le gouvernement l’annonce",
+        "texte": "Le Premier ministre engage sa responsabilité sur un texte devant l’Assemblée."
+      },
+      {
+        "titre": "Les députés ont 24 h",
+        "texte": "Pour s’y opposer, ils doivent déposer une motion de censure."
+      },
+      {
+        "titre": "Le vote de la motion",
+        "texte": "Il faut la majorité absolue des députés, soit 289 voix, pour qu’elle passe."
+      },
+      {
+        "titre": "Deux issues possibles",
+        "texte": "Motion rejetée : le texte est adopté. Motion votée : le texte tombe et le gouvernement doit démissionner."
+      }
+    ],
+    "pour": "Il évite le blocage quand aucune majorité ne se dégage, surtout pour le budget.",
+    "contre": "Il prive les députés d’un vote sur le texte et limite le débat.",
+    "bon_a_savoir": "Depuis 2008, il ne peut servir sans limite que pour les budgets. Pour les autres lois : une seule fois par session.",
+    "autres": [
+      "Pourquoi la BCE monte ses taux ?",
+      "Présidentielle : comment ça marche ?",
+      "C’est quoi une motion de censure ?"
+    ]
+  },
+  "info_ou_intox": {
+    "affirmations": [
+      {
+        "categorie": "POLITIQUE",
+        "affirmation": "Une vidéo montre des députés français qui se battent dans l’Assemblée nationale.",
+        "est_vrai": false,
+        "explication": "La vidéo a bien été filmée dans un Parlement… mais en Albanie, pas en France.",
+        "verifie_par": "Africa Check"
+      },
+      {
+        "categorie": "SOCIÉTÉ",
+        "affirmation": "La prime de Noël est versée automatiquement à plus de deux millions de foyers.",
+        "est_vrai": true,
+        "explication": "Elle arrive à partir du 15 décembre, sans démarche à faire, pour les foyers qui y ont droit.",
+        "verifie_par": "franceinfo"
+      },
+      {
+        "categorie": "MONDE",
+        "affirmation": "Cette photo montre un drone français abattu par l’armée malienne le 2 décembre.",
+        "est_vrai": false,
+        "explication": "La photo vient d’un drone tombé au Soudan en octobre. Le drapeau français a été ajouté ensuite.",
+        "verifie_par": "Africa Check"
+      },
+      {
+        "categorie": "MONDE",
+        "affirmation": "Au G20, Donald Trump a déclaré n’avoir « aucun respect » pour Emmanuel Macron.",
+        "est_vrai": false,
+        "explication": "La vidéo qui circule a été manipulée : il n’a pas tenu ces propos.",
+        "verifie_par": "Africa Check"
+      },
+      {
+        "categorie": "SOCIÉTÉ",
+        "affirmation": "Dans certains pays, on peut déjà voter dès 16 ans.",
+        "est_vrai": true,
+        "explication": "Plusieurs pays autorisent le vote à 16 ans. En France, il faut toujours avoir 18 ans.",
+        "verifie_par": "franceinfo"
+      }
+    ]
+  }
+}
