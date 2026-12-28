@@ -7,7 +7,7 @@
   "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361936-bhv-marais-le-grand-magasin-ferme-definitivement-ce-dimanche-27-decembre-2026"
  },
  "sprint": {
-  "duree_totale_s": 200,
+  "duree_totale_s": 100,
   "nb_stories": 12,
   "stories": [
    {
@@ -89,14 +89,14 @@
    },
    {
     "theme": "Santé",
-    "chiffre": "46",
-    "legende": "jours d’air « mauvais » en 2026",
-    "titre": "Montpellier : plus de jours de pollution",
-    "texte": "La métropole de Montpellier a compté 46 jours de mauvaise qualité de l’air cette année (au 15 décembre), plus qu’en 2025. L’ozone est en cause dans 43 cas.",
-    "et_alors": "L’ozone, lié au soleil et à la circulation, irrite les poumons, surtout chez les enfants et les personnes fragiles.",
-    "source": "Tout Montpellier",
-    "url": "https://toutmontpellier.fr/news/qualite-air-montpellier-metropole-ozone-2026",
-    "mots_cles_photo": "city air pollution sun"
+    "chiffre": "13/13",
+    "legende": "régions de l’Hexagone en épidémie de grippe",
+    "titre": "La grippe partout en France",
+    "texte": "Toutes les régions de l’Hexagone sont en phase épidémique de grippe, et la bronchiolite et le Covid progressent aussi. Santé publique France s’attend à une nouvelle hausse pendant les vacances.",
+    "et_alors": "Il est encore temps de se faire vacciner : moins d’un senior sur deux l’est cette année.",
+    "source": "Santé publique France / AA",
+    "url": "https://aa.com.tr/fr/sante/france-la-grippe-le-covid-19-et-la-bronchiolite-progressent-avant-noël/4168464",
+    "mots_cles_photo": "flu winter tissue"
    },
    {
     "theme": "Culture",
@@ -122,25 +122,25 @@
    },
    {
     "theme": "Sport",
-    "chiffre": "🏉",
-    "legende": "",
-    "titre": "Montpellier bat Bayonne en Top 14",
-    "texte": "Dimanche, le MHR a renversé Bayonne à domicile et décroché le bonus offensif lors de la 13e journée.",
-    "et_alors": "Cette victoire conforte Montpellier dans le haut du classement, après sa finale de Top 14 la saison dernière.",
-    "source": "Tout Montpellier / Midi Libre",
-    "url": "https://toutmontpellier.fr/news/top-14-montpellier-renverse-bayonne-et-decroche-le-bonus-offensif",
-    "mots_cles_photo": "rugby match stadium"
+    "chiffre": "6e",
+    "legende": "round",
+    "titre": "Cédric Doumbé bat Jake Paul",
+    "texte": "À Dubaï, le Français Cédric Doumbé a arrêté l’Américain Jake Paul au sixième round de leur combat de boxe.",
+    "et_alors": "Ce combat très médiatisé opposait un champion de sports de combat à un youtubeur devenu boxeur.",
+    "source": "Combat Boxe",
+    "url": "https://combat-boxe.com/",
+    "mots_cles_photo": "boxing ring gloves"
    },
    {
     "theme": "Sport",
-    "chiffre": "4e",
-    "legende": "département de France pour le tennis",
-    "titre": "L’Hérault, terre de tennis",
-    "texte": "Avec 24,2 licences pour 1 000 habitants, l’Hérault est le 4e département français pour la pratique du tennis en club.",
-    "et_alors": "Le sport en club, c’est aussi des milliers de bénévoles qui font vivre les villes et les villages.",
-    "source": "Tout Montpellier",
-    "url": "https://toutmontpellier.fr/news/licences-sportives-herault-tennis-football-2025",
-    "mots_cles_photo": "tennis court ball"
+    "chiffre": "🏃",
+    "legende": "",
+    "titre": "Un record à la Corrida de Houilles",
+    "texte": "Dimanche, le Marocain Anass Essayi et l’Éthiopienne Aynadis Mebratu ont gagné la célèbre course de 10 km de fin d’année près de Paris ; Mebratu a battu le record de l’épreuve.",
+    "et_alors": "La Corrida de Houilles, 54e édition cette année, est l’une des courses sur route les plus rapides de France.",
+    "source": "Sport News Africa",
+    "url": "https://sportnewsafrica.com/actualites/en-direct-fil-sport-africain-28-decembre-2026/",
+    "mots_cles_photo": "road race runners city"
    }
   ]
  },
