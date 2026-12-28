@@ -1,0 +1,579 @@
+{
+ "date": "2026-12-28",
+ "chiffre_du_jour": {
+  "chiffre": "660",
+  "texte": "salariés environ perdent leur emploi avec la fermeture définitive du BHV, grand magasin parisien vieux de 170 ans.",
+  "source": "AFP / Le Monde",
+  "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361936-bhv-marais-le-grand-magasin-ferme-definitivement-ce-dimanche-27-decembre-2026"
+ },
+ "sprint": {
+  "duree_totale_s": 200,
+  "nb_stories": 12,
+  "stories": [
+   {
+    "theme": "Politique",
+    "chiffre": "32",
+    "legende": "bombes larguées selon Donald Trump",
+    "titre": "Les États-Unis frappent Cuba",
+    "texte": "Dans la nuit de dimanche à lundi, des avions américains ont visé des installations militaires du port de La Havane. Washington dit avoir détruit un programme de drones d’attaque.",
+    "et_alors": "Une attaque directe contre Cuba fait monter la tension dans toute la région et inquiète la communauté internationale.",
+    "source": "AFP / Reuters",
+    "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/washington-frappe-des-cibles-militaires-a-la-havane-met-en-garde-contre-une-riposte-RTR26ABFCZCDHBD5XS4JV2LMH4/",
+    "mots_cles_photo": "Havana harbor night"
+   },
+   {
+    "theme": "Politique",
+    "chiffre": "120",
+    "legende": "signataires d’une tribune",
+    "titre": "Un appel de soutien à Dominique de Villepin",
+    "texte": "120 personnes, dont 63 élus et 29 maires, ont signé une tribune pour soutenir sa candidature à la présidentielle de 2027. Elles demandent aux maires de lui donner leurs parrainages.",
+    "et_alors": "Pour se présenter, chaque candidat doit réunir 500 signatures d’élus avant le 5 mars 2027.",
+    "source": "La Tribune Dimanche / BFMTV",
+    "url": "https://ecolin.fr/bulletin-france-28-decembre-2026/",
+    "mots_cles_photo": "French town hall mayor"
+   },
+   {
+    "theme": "Économie",
+    "chiffre": "170 ans",
+    "legende": "d’existence",
+    "titre": "Le BHV ferme définitivement",
+    "texte": "Le grand magasin de la rue de Rivoli, à Paris, a fermé dimanche soir, tout comme le BHV Parly 2. Aucun repreneur n’a été retenu par la justice.",
+    "et_alors": "Après Camaïeu ou Pimkie, c’est un nouveau symbole des difficultés des grands magasins face au commerce en ligne.",
+    "source": "AFP / franceinfo",
+    "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361936-bhv-marais-le-grand-magasin-ferme-definitivement-ce-dimanche-27-decembre-2026",
+    "mots_cles_photo": "Paris department store facade"
+   },
+   {
+    "theme": "Économie",
+    "chiffre": "PER",
+    "legende": "plan d’épargne retraite",
+    "titre": "Débloquer son épargne retraite pour son enfant",
+    "texte": "Depuis le 28 décembre, les parents peuvent retirer en avance l’argent de leur PER si leur enfant à charge a une maladie grave, un handicap ou un accident grave.",
+    "et_alors": "Avant, cet argent restait en principe bloqué jusqu’à la retraite, sauf quelques exceptions.",
+    "source": "Journal officiel / franceinfo",
+    "url": "https://ecolin.fr/bulletin-france-28-decembre-2026/",
+    "mots_cles_photo": "family savings jar"
+   },
+   {
+    "theme": "Sciences",
+    "chiffre": "⏱",
+    "legende": "",
+    "titre": "L’horloge nucléaire, découverte de l’année",
+    "texte": "Le magazine Physics World a désigné l’horloge au thorium comme la grande avancée de 2026 en physique. Elle mesure le temps grâce au noyau de l’atome, et non à ses électrons.",
+    "et_alors": "Ces horloges pourraient devenir encore plus précises que les meilleures horloges atomiques et aider à tester les lois de la physique.",
+    "source": "Physics World / PTB",
+    "url": "https://www.eurekalert.org/news-releases/1156505",
+    "mots_cles_photo": "laser laboratory clock"
+   },
+   {
+    "theme": "Sciences",
+    "chiffre": "🔐",
+    "legende": "",
+    "titre": "Mistral AI confirme une intrusion",
+    "texte": "L’entreprise française d’intelligence artificielle a confirmé un incident de sécurité en novembre, touchant quelques espaces de travail temporaires. L’accès a été coupé en quelques heures.",
+    "et_alors": "Même les champions de la tech doivent se protéger : les cyberattaques visent de plus en plus les entreprises d’IA.",
+    "source": "AFP / Le Figaro",
+    "url": "https://ecolin.fr/bulletin-france-28-decembre-2026/",
+    "mots_cles_photo": "cybersecurity laptop lock"
+   },
+   {
+    "theme": "Santé",
+    "chiffre": "🏥",
+    "legende": "",
+    "titre": "Les urgences toujours sous pression",
+    "texte": "Grippe, bronchiolite et Covid circulent en même temps. Samu-Urgences de France explique que le manque de lits à l’hôpital reste le principal problème.",
+    "et_alors": "En période d’épidémies, il vaut mieux appeler son médecin ou le 15 avant de se déplacer aux urgences.",
+    "source": "France Inter / franceinfo",
+    "url": "https://ecolin.fr/bulletin-france-28-decembre-2026/",
+    "mots_cles_photo": "hospital emergency corridor"
+   },
+   {
+    "theme": "Santé",
+    "chiffre": "46",
+    "legende": "jours d’air « mauvais » en 2026",
+    "titre": "Montpellier : plus de jours de pollution",
+    "texte": "La métropole de Montpellier a compté 46 jours de mauvaise qualité de l’air cette année (au 15 décembre), plus qu’en 2025. L’ozone est en cause dans 43 cas.",
+    "et_alors": "L’ozone, lié au soleil et à la circulation, irrite les poumons, surtout chez les enfants et les personnes fragiles.",
+    "source": "Tout Montpellier",
+    "url": "https://toutmontpellier.fr/news/qualite-air-montpellier-metropole-ozone-2026",
+    "mots_cles_photo": "city air pollution sun"
+   },
+   {
+    "theme": "Culture",
+    "chiffre": "11",
+    "legende": "spectacles annulés",
+    "titre": "Grève à l’Opéra de Paris",
+    "texte": "Depuis le 27 novembre, une partie du personnel est en grève : 11 représentations ont été annulées à Garnier et à Bastille, et un préavis court jusqu’au 31 décembre.",
+    "et_alors": "Environ 27 000 spectateurs ont été touchés selon la direction, en pleine période des fêtes.",
+    "source": "AFP / Sortir à Paris",
+    "url": "https://www.sortiraparis.com/actualites/a-paris/articles/362105-greve-a-l-opera-de-paris-annulations-en-serie-a-garnier-et-bastille",
+    "mots_cles_photo": "Opera Garnier Paris"
+   },
+   {
+    "theme": "Culture",
+    "chiffre": "🎭",
+    "legende": "",
+    "titre": "La dernière de « Roberto Zucco »",
+    "texte": "Le Théâtre des Mathurins, à Paris, joue pour la dernière fois la pièce de Bernard-Marie Koltès, inspirée d’un fait divers réel.",
+    "et_alors": "Koltès est l’un des auteurs de théâtre français les plus joués dans le monde.",
+    "source": "Sortir à Paris",
+    "url": "https://www.sortiraparis.com/actualites/a-paris/guides/220535-les-actualites-et-infos-de-ce-a-paris-et-en-ile-de-france",
+    "mots_cles_photo": "theatre stage curtain"
+   },
+   {
+    "theme": "Sport",
+    "chiffre": "🏉",
+    "legende": "",
+    "titre": "Montpellier bat Bayonne en Top 14",
+    "texte": "Dimanche, le MHR a renversé Bayonne à domicile et décroché le bonus offensif lors de la 13e journée.",
+    "et_alors": "Cette victoire conforte Montpellier dans le haut du classement, après sa finale de Top 14 la saison dernière.",
+    "source": "Tout Montpellier / Midi Libre",
+    "url": "https://toutmontpellier.fr/news/top-14-montpellier-renverse-bayonne-et-decroche-le-bonus-offensif",
+    "mots_cles_photo": "rugby match stadium"
+   },
+   {
+    "theme": "Sport",
+    "chiffre": "4e",
+    "legende": "département de France pour le tennis",
+    "titre": "L’Hérault, terre de tennis",
+    "texte": "Avec 24,2 licences pour 1 000 habitants, l’Hérault est le 4e département français pour la pratique du tennis en club.",
+    "et_alors": "Le sport en club, c’est aussi des milliers de bénévoles qui font vivre les villes et les villages.",
+    "source": "Tout Montpellier",
+    "url": "https://toutmontpellier.fr/news/licences-sportives-herault-tennis-football-2025",
+    "mots_cles_photo": "tennis court ball"
+   }
+  ]
+ },
+ "pres_de_chez_toi": {
+  "villes": {
+   "paris": [
+    {
+     "rubrique": "Transports",
+     "badge": "RER B",
+     "titre": "Le RER B toujours coupé au sud",
+     "quand": "Jusqu’à nouvel ordre",
+     "ou": "Entre Antony et Le Guichet",
+     "lat": 48.755,
+     "lng": 2.297,
+     "texte": "La ligne reste interrompue sur ce tronçon après un incendie sur un site technique à Massy-Palaiseau.",
+     "points": [
+      "La RATP a écarté une réouverture anticipée.",
+      "Prévois un itinéraire de remplacement avant de partir."
+     ],
+     "source": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361976-rer-b-le-point-sur-la-coupure-entre-antony-et-le-guichet-avant-le-nouvel-an"
+    },
+    {
+     "rubrique": "Ma ville",
+     "badge": "🏬",
+     "titre": "Le BHV a fermé ses portes",
+     "quand": "Depuis dimanche 27 décembre",
+     "ou": "Rue de Rivoli (4e)",
+     "lat": 48.8573,
+     "lng": 2.3534,
+     "texte": "Le grand magasin, ouvert depuis 170 ans, a fermé définitivement.",
+     "points": [
+      "Environ 660 salariés sont concernés.",
+      "Le sort des cartes cadeaux n’est pas encore précisé."
+     ],
+     "source": "AFP / Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361936-bhv-marais-le-grand-magasin-ferme-definitivement-ce-dimanche-27-decembre-2026"
+    },
+    {
+     "rubrique": "Sorties",
+     "badge": "🎄",
+     "titre": "Les chalets de Noël de Montmartre",
+     "quand": "Jusqu’au dimanche 3 janvier, 10 h – 20 h",
+     "ou": "Place des Abbesses (18e)",
+     "lat": 48.8845,
+     "lng": 2.3385,
+     "texte": "Les derniers jours pour profiter des chalets de Noël.",
+     "points": [
+      "Entrée libre."
+     ],
+     "source": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/guides/121534-bons-plans-a-paris-cette-semaine-du-28-decembre-2026-au-3-janvier-2027"
+    }
+   ],
+   "montpellier": [
+    {
+     "rubrique": "Sorties",
+     "badge": "🎄",
+     "titre": "Derniers jours du marché de Noël",
+     "quand": "Jusqu’au mercredi 30 décembre",
+     "ou": "Promenade du Peyrou",
+     "lat": 43.611,
+     "lng": 3.8705,
+     "texte": "L’édition 2026 du marché de Noël se termine cette semaine.",
+     "points": [
+      "Les illuminations restent en place jusqu’au 4 janvier."
+     ],
+     "source": "Ville de Montpellier",
+     "url": "https://www.montpellier.fr/"
+    },
+    {
+     "rubrique": "Ma ville",
+     "badge": "🎁",
+     "titre": "Des cadeaux vides pour alerter la préfète",
+     "quand": "Mardi 29 décembre",
+     "ou": "Devant la préfecture de l’Hérault",
+     "lat": 43.6114,
+     "lng": 3.876,
+     "texte": "Les commerçants du centre-ville vont remettre une centaine de cadeaux vides à la préfète.",
+     "points": [
+      "Ils veulent signaler un mois de décembre très en dessous de leurs attentes."
+     ],
+     "source": "Tout Montpellier",
+     "url": "https://toutmontpellier.fr/actualites/societe"
+    },
+    {
+     "rubrique": "Ma ville",
+     "badge": "👥",
+     "titre": "Montpellier compte 314 309 habitants",
+     "quand": "Nouveaux chiffres du recensement",
+     "ou": "Montpellier",
+     "lat": null,
+     "lng": null,
+     "texte": "Le recensement confirme la croissance de la ville.",
+     "points": [
+      "Seize communes de la Métropole grandissent encore plus vite."
+     ],
+     "source": "Tout Montpellier",
+     "url": "https://toutmontpellier.fr/news/recensement-montpellier-compte-314-309-habitants-seize-communes-de-la"
+    }
+   ]
+  },
+  "departements": {
+   "75": [
+    {
+     "rubrique": "Ma ville",
+     "badge": "🌲",
+     "titre": "Où déposer ton sapin de Noël",
+     "quand": "Du 26 décembre au 20 janvier",
+     "ou": "196 points de collecte à Paris",
+     "lat": null,
+     "lng": null,
+     "texte": "Les sapins collectés sont recyclés.",
+     "points": [
+      "Enlève décorations et sac avant de le déposer."
+     ],
+     "source": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/noel-et-fetes/articles/158649-sapin-de-noel-a-paris-ou-le-deposer-les-196-points-de-collecte-2026-2027"
+    },
+    {
+     "rubrique": "Ma ville",
+     "badge": "❄️",
+     "titre": "De la neige possible pour le Nouvel An",
+     "quand": "À partir du mercredi 30 décembre",
+     "ou": "Paris et Île-de-France",
+     "lat": null,
+     "lng": null,
+     "texte": "L’air froid revient et des flocons ne sont pas exclus autour du 31 décembre.",
+     "points": [
+      "Prévisions à surveiller d’ici là."
+     ],
+     "source": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/articles/362445-neige-a-paris-et-en-ile-de-france-pour-le-nouvel-an-2027"
+    }
+   ],
+   "34": [
+    {
+     "rubrique": "Transports",
+     "badge": "🚆",
+     "titre": "Train hors quai : attention à la descente",
+     "quand": "Jusqu’au 31 décembre",
+     "ou": "Saint-Aunès, Valergues, Lunel-Viel",
+     "lat": 43.64,
+     "lng": 3.96,
+     "texte": "Dans ces gares, les dernières voitures du train s’arrêtent hors du quai.",
+     "points": [
+      "Installe-toi plutôt à l’avant du train."
+     ],
+     "source": "Tout Montpellier",
+     "url": "https://toutmontpellier.fr/news/st-aunes-valergues-lunel-viel-dernieres-voitures-d-un-train-hors-quai"
+    },
+    {
+     "rubrique": "Sorties",
+     "badge": "🎡",
+     "titre": "Le Winter Festival du Cap d’Agde",
+     "quand": "Première édition en cours",
+     "ou": "Esplanade Pierre-Racine, Cap d’Agde",
+     "lat": 43.278,
+     "lng": 3.515,
+     "texte": "Un nouveau festival d’hiver s’installe au Cap d’Agde.",
+     "points": [
+      "Une animation de plus pour les vacances de fin d’année."
+     ],
+     "source": "Tout Montpellier",
+     "url": "https://toutmontpellier.fr/news/cap-d-agde-le-winter-festival-ouvre-sa-premiere-edition-sur-l-esplanad"
+    },
+    {
+     "rubrique": "Sorties",
+     "badge": "🌊",
+     "titre": "Bains collectifs en eau froide",
+     "quand": "Pour finir 2026 et commencer 2027",
+     "ou": "Cap d’Agde, Portiragnes (et Le Grau-du-Roi)",
+     "lat": null,
+     "lng": null,
+     "texte": "Trois rendez-vous pour se jeter à l’eau en groupe.",
+     "points": [
+      "Renseigne-toi sur les horaires auprès des communes."
+     ],
+     "source": "Tout Montpellier",
+     "url": "https://toutmontpellier.fr/news/cap-d-agde-portiragnes-grau-du-roi-trois-bains-collectifs-en-eau-froid"
+    }
+   ]
+  }
+ },
+ "sourire": {
+  "bonnes_nouvelles": [
+   {
+    "categorie": "Science",
+    "lieu": "Monde",
+    "titre": "Une horloge révolutionnaire",
+    "texte": "L’horloge nucléaire au thorium a été élue avancée scientifique de l’année 2026 par Physics World.",
+    "source": "Physics World / PTB",
+    "url": "https://www.eurekalert.org/news-releases/1156505",
+    "mots_cles_photo": "precision clock science"
+   },
+   {
+    "categorie": "Solidarité",
+    "lieu": "France",
+    "titre": "800 km à pied pour le vivre-ensemble",
+    "texte": "Partie de Marseille le 23 novembre, une marche contre le racisme est arrivée à Trappes (Yvelines) le 27 décembre.",
+    "source": "franceinfo / 20 Minutes",
+    "url": "https://ecolin.fr/bulletin-france-28-decembre-2026/",
+    "mots_cles_photo": "people walking together road"
+   },
+   {
+    "categorie": "Nature",
+    "lieu": "RD Congo",
+    "titre": "Bienvenue à un nouveau singe",
+    "texte": "Une nouvelle espèce de singe a été découverte cette année dans le parc national de la Lomami.",
+    "source": "Le360",
+    "url": "https://fr.le360.ma/societe/le-vrai-bilan-de-lannee-2026_2PQK5AV36NGGBISOCPPXW7OGUA/",
+    "mots_cles_photo": "monkey rainforest"
+   },
+   {
+    "categorie": "Culture",
+    "lieu": "Sète",
+    "titre": "Un jeu vidéo gratuit pour les joutes",
+    "texte": "Un Sétois a créé « Joutes à Sète », un jeu vidéo gratuit pour découvrir cette tradition nautique.",
+    "source": "Tout Montpellier",
+    "url": "https://toutmontpellier.fr/news/sete-alain-mattia-cree-joutes-a-sete-un-jeu-video-gratuit-pour-monter",
+    "mots_cles_photo": "boats harbor Sete"
+   },
+   {
+    "categorie": "Environnement",
+    "lieu": "Paris",
+    "titre": "Les sapins auront une seconde vie",
+    "texte": "196 points de collecte permettent de recycler les sapins de Noël jusqu’au 20 janvier.",
+    "source": "Sortir à Paris",
+    "url": "https://www.sortiraparis.com/actualites/noel-et-fetes/articles/158649-sapin-de-noel-a-paris-ou-le-deposer-les-196-points-de-collecte-2026-2027",
+    "mots_cles_photo": "christmas tree recycling"
+   }
+  ]
+ },
+ "vu_par_les_medias": {
+  "sujets": [
+   {
+    "titre": "Les frappes américaines sur Cuba",
+    "faits_communs": [
+     "Dans la nuit du 27 au 28 décembre, l’armée américaine a frappé des installations militaires du port de La Havane.",
+     "Donald Trump affirme avoir détruit un programme de drones d’attaque cubain.",
+     "Aucun bilan indépendant des dégâts n’est encore disponible."
+    ],
+    "medias": [
+     {
+      "media": "AFP (via La Libre)",
+      "type": "Agence de presse",
+      "angle": "International",
+      "resume": "Met l’accent sur ce qu’un journaliste a entendu sur place (six explosions) et sur l’avertissement de Washington contre toute riposte.",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/28/washington-frappe-des-cibles-militaires-a-la-havane-met-en-garde-contre-une-riposte-RTR26ABFCZCDHBD5XS4JV2LMH4/"
+     },
+     {
+      "media": "Reuters (via Boursorama)",
+      "type": "Agence de presse",
+      "angle": "Institutions",
+      "resume": "Détaille la chaîne militaire : avions F-35, commandement sud américain, et les accusations du ministre américain de la Défense.",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/l-armee-americaine-a-attaque-des-cibles-militaires-a-cuba-88b5d473404e9f66c39775fae4c974d1"
+     },
+     {
+      "media": "Axios",
+      "type": "Site d’info américain",
+      "angle": "Politique",
+      "resume": "Présente l’opération comme une escalade importante mais limitée dans la pression américaine sur le gouvernement cubain.",
+      "url": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones"
+     },
+     {
+      "media": "Armées.com",
+      "type": "Site spécialisé défense",
+      "angle": "Militaire",
+      "resume": "S’interroge sur le bilan réel : Washington parle d’arsenal détruit, La Havane évoque une attaque limitée avec un blessé.",
+      "url": "https://armees.com/cuba-frappes-americaines-f35-drones-la-havane/"
+     }
+    ]
+   },
+   {
+    "titre": "La fermeture du BHV",
+    "faits_communs": [
+     "Le BHV de la rue de Rivoli et le BHV Parly 2 ont fermé définitivement le 27 décembre au soir.",
+     "Environ 650 à 660 salariés perdent leur emploi.",
+     "Aucune offre de reprise n’a été retenue ; la liquidation est attendue le 11 janvier 2027."
+    ],
+    "medias": [
+     {
+      "media": "franceinfo",
+      "type": "Média public",
+      "angle": "Économie",
+      "resume": "Revient sur les causes : dettes, départ de grandes marques et arrivée de Shein qui n’a pas relancé le magasin.",
+      "url": "https://ecolin.fr/bulletin-france-28-decembre-2026/"
+     },
+     {
+      "media": "Le Monde (cité par Sortir à Paris)",
+      "type": "Quotidien national",
+      "angle": "Social",
+      "resume": "Insiste sur le nombre de salariés touchés, près de 660 entre Paris et Parly 2.",
+      "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361936-bhv-marais-le-grand-magasin-ferme-definitivement-ce-dimanche-27-decembre-2026"
+     },
+     {
+      "media": "LSA",
+      "type": "Presse professionnelle",
+      "angle": "Économie",
+      "resume": "Suit le dossier sous l’angle du commerce : départ de marques comme Dior ou Guerlain et changements de propriétaires.",
+      "url": "https://www.lsa-conso.fr/bhv/"
+     },
+     {
+      "media": "Médiaterranée",
+      "type": "Site d’info",
+      "angle": "Pratique",
+      "resume": "Donne des conseils aux clients sur les cartes cadeaux, avoirs et commandes en cours.",
+      "url": "https://www.mediaterranee.com/2552026-le-bhv-fermera-definitivement-dimanche-soir-plus-tot-que-prevu.html"
+     }
+    ]
+   },
+   {
+    "titre": "Le missile russe abattu en Finlande",
+    "faits_communs": [
+     "Le 23 décembre, des avions finlandais ont abattu un objet au-dessus de Pyhäjärvi, dans le centre du pays.",
+     "La Finlande a confirmé qu’il s’agissait d’un missile de croisière russe Kh-101.",
+     "La Finlande, membre de l’OTAN depuis 2023, a convoqué l’ambassadeur de Russie."
+    ],
+    "medias": [
+     {
+      "media": "AFP (via La Libre)",
+      "type": "Agence de presse",
+      "angle": "International",
+      "resume": "Met en avant la réaction diplomatique : ambassadeur russe convoqué et soutiens européens.",
+      "url": "https://lalibre.be/dernieres-depeches/2026/12/25/finlande-lengin-volant-abattu-probablement-un-missile-russe-charge-dexplosifs-selon-helsinki-5LP6SH7RWFE65I3ZMG5WAHT4MQ"
+     },
+     {
+      "media": "CNN",
+      "type": "Chaîne d’info américaine",
+      "angle": "Militaire",
+      "resume": "Souligne que le missile se dirigeait vers un dépôt d’armes, d’où la décision de l’abattre.",
+      "url": "https://keyt.com/news/national-world/cnn-world/2026/12/25/finland-says-it-shot-down-a-russian-cruise-missile-that-violated-its-airspace/"
+     },
+     {
+      "media": "Newsweek",
+      "type": "Magazine américain",
+      "angle": "Défense",
+      "resume": "Explique ce qu’est un Kh-101 et pourquoi ce type de missile inquiète.",
+      "url": "https://newsweek.com/kh-101-missiles-finland-russia-12873078"
+     },
+     {
+      "media": "Al Jazeera",
+      "type": "Chaîne internationale",
+      "angle": "International",
+      "resume": "Présente le missile comme tiré depuis un bombardier et volant bas pour échapper aux radars.",
+      "url": "https://aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+     }
+    ]
+   }
+  ]
+ },
+ "pour_y_voir_clair": {
+  "question": "C’est quoi une liquidation judiciaire ?",
+  "lien_actu": "La fermeture du BHV, qui devrait être placé en liquidation judiciaire le 11 janvier 2027.",
+  "en_une_phrase": "C’est la décision d’un tribunal d’arrêter une entreprise qui ne peut plus payer ses dettes et de vendre ce qu’elle possède pour rembourser une partie de ce qu’elle doit.",
+  "etapes": [
+   {
+    "titre": "1. La cessation de paiements",
+    "texte": "L’entreprise n’a plus assez d’argent pour payer ses factures et ses salaires."
+   },
+   {
+    "titre": "2. Le redressement judiciaire",
+    "texte": "Le tribunal lui laisse du temps pour se réorganiser ou trouver un repreneur."
+   },
+   {
+    "titre": "3. Pas de solution ?",
+    "texte": "Si aucun plan ni repreneur ne convient, le tribunal prononce la liquidation."
+   },
+   {
+    "titre": "4. La fin de l’entreprise",
+    "texte": "Les salariés sont licenciés et les biens vendus pour payer en priorité les salaires dus, puis les autres créanciers."
+   }
+  ],
+  "pour": "Bon à savoir : les salaires impayés sont garantis par un fonds spécial (l’AGS), financé par les employeurs.",
+  "contre": "Bon à savoir : les fournisseurs et clients (cartes cadeaux, avoirs) sont souvent remboursés en dernier, voire pas du tout.",
+  "bon_a_savoir": "Une liquidation n’est pas toujours la fin d’une marque : son nom peut être racheté plus tard par une autre entreprise.",
+  "sources": [
+   "https://www.service-public.fr/professionnels-entreprises/vosdroits/F31321",
+   "https://www.mediaterranee.com/2552026-le-bhv-fermera-definitivement-dimanche-soir-plus-tot-que-prevu.html"
+  ]
+ },
+ "info_ou_intox": {
+  "affirmations": [
+   {
+    "categorie": "International",
+    "affirmation": "Une photo montre un drone français abattu par l’armée malienne le 2 décembre.",
+    "est_vrai": false,
+    "explication": "Faux : la photo vient d’une vidéo filmée au Soudan, publiée dès octobre 2026.",
+    "verifie_par": "Africa Check",
+    "url_verif": "https://africacheck.org/fr/fact-checks/meta-programme-fact-checks/faux-cette-image-ne-montre-pas-un-drone-francais-abattu-par",
+    "description_visuel": "Une photo d’un drone militaire posé au sol dans le désert.",
+    "image": null
+   },
+   {
+    "categorie": "Médias",
+    "affirmation": "Des grands médias nigérians ont publié des articles annonçant de fausses nouvelles avant les élections.",
+    "est_vrai": false,
+    "explication": "Faux : ces « articles » ont été fabriqués avec l’IA en copiant l’identité visuelle de vrais médias. L’AFP en a repéré six.",
+    "verifie_par": "AFP Factuel",
+    "url_verif": "https://www.boursedirect.fr/fr/actualites/categorie/arts-culture-et-spectacles/nigeria-l-identite-visuelle-de-medias-detournee-par-ia-pour-diffuser-des-infox-avant-les-elections-afp-c8c185adfee47d07b250bd0fde3d032bd36cca6f",
+    "description_visuel": "Des captures d’écran ressemblant à des pages de journaux connus.",
+    "image": null
+   },
+   {
+    "categorie": "Sport",
+    "affirmation": "Le ministre marocain des Sports a déclaré que « le Maroc ne représente pas l’Afrique » à la Coupe du monde.",
+    "est_vrai": false,
+    "explication": "Faux : le ministre n’a jamais tenu ces propos, qui lui ont été attribués sur les réseaux sociaux.",
+    "verifie_par": "Africa Check",
+    "url_verif": "https://africacheck.org/fr/node/7485",
+    "description_visuel": null,
+    "image": null
+   },
+   {
+    "categorie": "Défense",
+    "affirmation": "La Finlande a abattu un missile russe au-dessus de son territoire.",
+    "est_vrai": true,
+    "explication": "Vrai : la Finlande a confirmé qu’il s’agissait d’un missile de croisière russe Kh-101, abattu le 23 décembre.",
+    "verifie_par": "Présidence finlandaise / AFP",
+    "url_verif": "https://lalibre.be/dernieres-depeches/2026/12/25/finlande-lengin-volant-abattu-probablement-un-missile-russe-charge-dexplosifs-selon-helsinki-5LP6SH7RWFE65I3ZMG5WAHT4MQ",
+    "description_visuel": null,
+    "image": null
+   },
+   {
+    "categorie": "Économie",
+    "affirmation": "Le BHV, grand magasin parisien, a fermé définitivement.",
+    "est_vrai": true,
+    "explication": "Vrai : le magasin de la rue de Rivoli et celui de Parly 2 ont fermé le 27 décembre au soir, faute de repreneur.",
+    "verifie_par": "AFP",
+    "url_verif": "https://lalibre.be/economie/entreprises-startup/2026/12/24/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-S2KOLJ424VB7BBJD6UQB5L65DU",
+    "description_visuel": null,
+    "image": null
+   }
+  ]
+ }
+}
