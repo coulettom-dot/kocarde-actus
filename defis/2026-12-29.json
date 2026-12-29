@@ -1,7 +1,7 @@
 {
   "version": 1,
   "date": "2026-12-29",
-  "genere_le": "2026-12-29T12:20:00+01:00",
+  "genere_le": "2026-12-29T13:55:00+01:00",
   "defi_du_jour": {
     "id": "2026-12-29-jour",
     "theme": "presidentielle",
@@ -32,85 +32,58 @@
   },
   "express": [
     {
-      "id": "2026-12-29-x1",
-      "contexte": "Vœux du 31 décembre · 20 h",
-      "icone": "tv",
-      "question": "Les derniers vœux d’Emmanuel Macron dureront-ils plus de 10 minutes ?",
+      "id": "2026-12-29-j1",
+      "contexte": "ONU · aujourd’hui 16 h",
+      "icone": "globe",
+      "question": "Le Conseil de sécurité adoptera-t-il une résolution sur Cuba aujourd’hui ?",
       "options": [
         {
           "id": "oui",
-          "label": "Plus de 10 min",
+          "label": "Oui",
+          "cote": 5.0
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 1.15
+        }
+      ],
+      "ferme_le": "2026-12-29T15:55:00+01:00",
+      "resultat_attendu": "aujourd’hui",
+      "source_resolution": "compte rendu officiel de la séance (press.un.org)",
+      "pourquoi_incertain": "La réunion d’urgence a été demandée par la Russie et la Chine. Pour qu’une résolution passe, aucun des cinq membres permanents, dont les États-Unis, ne doit voter contre.",
+      "personnalites": [],
+      "camp_equilibre": "institution"
+    },
+    {
+      "id": "2026-12-29-j2",
+      "contexte": "ONU · aujourd’hui 16 h",
+      "icone": "globe",
+      "question": "Le représentant de la France dira-t-il que la France « condamne » les frappes ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
           "cote": 1.7
         },
         {
           "id": "non",
-          "label": "10 min ou moins",
-          "cote": 2.1
-        }
-      ],
-      "ferme_le": "2026-12-31T19:55:00+01:00",
-      "source_resolution": "vidéo officielle sur elysee.fr",
-      "pourquoi_incertain": "Ses vœux pour 2026 avaient duré moins de 10 minutes, les plus courts depuis 2017. Ceux-ci seront les derniers de son mandat.",
-      "personnalites": [
-        "Emmanuel Macron"
-      ],
-      "camp_equilibre": "institution"
-    },
-    {
-      "id": "2026-12-29-x2",
-      "contexte": "Vœux du 31 décembre · 20 h",
-      "icone": "tv",
-      "question": "Le mot « présidentielle » sera-t-il prononcé dans les vœux ?",
-      "options": [
-        {
-          "id": "oui",
-          "label": "Oui",
-          "cote": 1.5
-        },
-        {
-          "id": "non",
           "label": "Non",
-          "cote": 2.5
+          "cote": 2.0
         }
       ],
-      "ferme_le": "2026-12-31T19:55:00+01:00",
-      "source_resolution": "texte officiel sur elysee.fr",
-      "pourquoi_incertain": "Le scrutin a lieu dans moins de quatre mois et le président ne peut pas se représenter. Il peut l’évoquer… ou l’éviter soigneusement.",
-      "personnalites": [
-        "Emmanuel Macron"
-      ],
+      "ferme_le": "2026-12-29T15:55:00+01:00",
+      "resultat_attendu": "aujourd’hui",
+      "source_resolution": "compte rendu officiel de la séance (press.un.org)",
+      "pourquoi_incertain": "La France doit à la fois défendre le droit international et ménager son allié américain : le choix des mots sera scruté.",
+      "personnalites": [],
       "camp_equilibre": "institution"
     },
     {
-      "id": "2026-12-29-x3",
-      "contexte": "Vœux du 31 décembre · 20 h",
-      "icone": "tv",
-      "question": "Un référendum sera-t-il annoncé pendant les vœux ?",
-      "options": [
-        {
-          "id": "oui",
-          "label": "Oui",
-          "cote": 6.0
-        },
-        {
-          "id": "non",
-          "label": "Non",
-          "cote": 1.12
-        }
-      ],
-      "ferme_le": "2026-12-31T19:55:00+01:00",
-      "source_resolution": "texte officiel sur elysee.fr",
-      "pourquoi_incertain": "Le 31 décembre 2024, il avait promis de consulter les Français sur de grands sujets. Cet engagement ne s’est pas concrétisé en 2025.",
-      "personnalites": [
-        "Emmanuel Macron"
-      ],
-      "camp_equilibre": "institution"
-    },
-    {
-      "id": "2026-12-29-x4",
-      "contexte": "Vœux du 31 décembre · 20 h",
-      "icone": "tv",
-      "question": "Le mot « Cuba » sera-t-il prononcé dans les vœux du président ?",
+      "id": "2026-12-29-j3",
+      "contexte": "Bourse de Paris · clôture 17 h 30",
+      "icone": "chart",
+      "question": "Le CAC 40 finira-t-il ce soir au-dessus de 8 401 points, pour une 8e hausse de suite ?",
       "options": [
         {
           "id": "oui",
@@ -123,105 +96,84 @@
           "cote": 1.8
         }
       ],
-      "ferme_le": "2026-12-31T19:55:00+01:00",
-      "source_resolution": "texte officiel sur elysee.fr",
-      "pourquoi_incertain": "Les frappes américaines et la rupture entre Cuba et Washington dominent l’actualité internationale, mais les vœux se concentrent souvent sur la France.",
-      "personnalites": [
-        "Emmanuel Macron"
-      ],
-      "camp_equilibre": "institution"
-    },
-    {
-      "id": "2026-12-29-x5",
-      "contexte": "ONU · New York",
-      "icone": "globe",
-      "question": "Le Conseil de sécurité de l’ONU se réunira-t-il sur Cuba avant le 31 décembre à minuit ?",
-      "options": [
-        {
-          "id": "oui",
-          "label": "Oui",
-          "cote": 1.6
-        },
-        {
-          "id": "non",
-          "label": "Non",
-          "cote": 2.2
-        }
-      ],
-      "ferme_le": "2026-12-30T23:59:00+01:00",
-      "source_resolution": "site officiel des réunions de l’ONU (press.un.org)",
-      "pourquoi_incertain": "Cuba a demandé une réunion d’urgence. Les États-Unis siègent au Conseil, et la date d’une réunion dépend de l’accord de ses membres.",
+      "ferme_le": "2026-12-29T16:30:00+01:00",
+      "resultat_attendu": "aujourd’hui",
+      "source_resolution": "Euronext (cours de clôture)",
+      "pourquoi_incertain": "L’indice a progressé sept séances d’affilée, mais il hésitait à la mi-journée, dans un marché très calme entre les fêtes.",
       "personnalites": [],
       "camp_equilibre": "institution"
     },
     {
-      "id": "2026-12-29-x6",
-      "contexte": "Ukraine · Russie",
-      "icone": "globe",
-      "question": "L’échange de prisonniers annoncé aura-t-il lieu avant le 31 décembre ?",
+      "id": "2026-12-29-j4",
+      "contexte": "Maison-Blanche",
+      "icone": "phone",
+      "question": "Donald Trump publiera-t-il un message sur Cuba sur son réseau Truth Social avant minuit ?",
       "options": [
         {
           "id": "oui",
           "label": "Oui",
-          "cote": 1.5
+          "cote": 1.3
         },
         {
           "id": "non",
           "label": "Non",
-          "cote": 2.5
+          "cote": 3.2
         }
       ],
-      "ferme_le": "2026-12-30T23:59:00+01:00",
-      "source_resolution": "annonce officielle ukrainienne ou russe, reprise par l’AFP",
-      "pourquoi_incertain": "Kiev et Moscou ont annoncé un échange cette semaine, mais les chiffres diffèrent selon les sources et ce type d’opération est souvent reporté.",
+      "ferme_le": "2026-12-29T18:00:00+01:00",
+      "resultat_attendu": "aujourd’hui",
+      "source_resolution": "compte officiel de Donald Trump sur Truth Social",
+      "pourquoi_incertain": "Il commente souvent l’actualité sur son réseau, mais il peut aussi choisir de laisser parler son administration.",
+      "personnalites": [
+        "Donald Trump"
+      ],
+      "camp_equilibre": "institution"
+    },
+    {
+      "id": "2026-12-29-j5",
+      "contexte": "Conseil constitutionnel · demain",
+      "icone": "law",
+      "question": "Le Conseil constitutionnel censurera-t-il au moins une mesure du budget 2027 ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 1.2
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 4.5
+        }
+      ],
+      "ferme_le": "2026-12-29T23:59:00+01:00",
+      "resultat_attendu": "demain",
+      "source_resolution": "décision publiée sur conseil-constitutionnel.fr",
+      "pourquoi_incertain": "Il rend sa décision demain. Il retire souvent des articles qui n’ont rien à faire dans une loi de finances, mais ce n’est pas automatique.",
       "personnalites": [],
       "camp_equilibre": "institution"
     },
     {
-      "id": "2026-12-29-x7",
-      "contexte": "Gouvernement · 31 décembre",
-      "icone": "plane",
-      "question": "Le Premier ministre sera-t-il bien en Guyane le 31 décembre ?",
+      "id": "2026-12-29-j6",
+      "contexte": "Budget 2027",
+      "icone": "law",
+      "question": "Le budget 2027 sera-t-il publié au Journal officiel avant le 1er janvier ?",
       "options": [
         {
           "id": "oui",
           "label": "Oui",
-          "cote": 1.12
+          "cote": 1.35
         },
         {
           "id": "non",
           "label": "Non",
-          "cote": 5.5
+          "cote": 3.0
         }
       ],
-      "ferme_le": "2026-12-30T20:00:00+01:00",
-      "source_resolution": "agenda officiel de Matignon",
-      "pourquoi_incertain": "Le déplacement est annoncé, mais un agenda peut toujours changer au dernier moment.",
-      "personnalites": [
-        "Sébastien Lecornu"
-      ],
-      "camp_equilibre": "institution"
-    },
-    {
-      "id": "2026-12-29-x8",
-      "contexte": "Économie · jeudi 31",
-      "icone": "chart",
-      "question": "L’indice PMI de l’industrie française de décembre sera-t-il au-dessus de 50 ?",
-      "options": [
-        {
-          "id": "oui",
-          "label": "Au-dessus de 50",
-          "cote": 2.3
-        },
-        {
-          "id": "non",
-          "label": "50 ou moins",
-          "cote": 1.6
-        }
-      ],
-      "ferme_le": "2026-12-31T09:00:00+01:00",
-      "source_resolution": "S&P Global / HCOB, publication du 31 décembre",
-      "pourquoi_incertain": "Au-dessus de 50, l’activité de l’industrie progresse ; en dessous, elle recule.",
+      "ferme_le": "2026-12-30T12:00:00+01:00",
+      "resultat_attendu": "d’ici le 31",
+      "source_resolution": "Journal officiel",
+      "pourquoi_incertain": "Après la décision du Conseil constitutionnel, le président doit promulguer la loi, qui est ensuite publiée au Journal officiel. Le calendrier est serré.",
       "personnalites": [],
       "camp_equilibre": "institution"
     },
@@ -246,53 +198,186 @@
       "source_resolution": "Santé publique France / réseau Sentinelles",
       "pourquoi_incertain": "La semaine dernière, 32 % des prélèvements étaient positifs. Le pic était attendu autour de Noël : la courbe peut encore monter ou commencer à baisser.",
       "personnalites": [],
-      "camp_equilibre": "institution"
+      "camp_equilibre": "institution",
+      "resultat_attendu": "demain"
     },
     {
-      "id": "2026-12-29-x10",
-      "contexte": "Gouvernement · début janvier",
-      "icone": "building",
-      "question": "Un remaniement du gouvernement sera-t-il annoncé avant le 10 janvier ?",
+      "id": "2026-12-29-x6",
+      "contexte": "Ukraine · Russie",
+      "icone": "globe",
+      "question": "L’échange de prisonniers annoncé aura-t-il lieu avant le 31 décembre ?",
       "options": [
         {
           "id": "oui",
           "label": "Oui",
-          "cote": 2.2
+          "cote": 1.5
         },
         {
           "id": "non",
           "label": "Non",
+          "cote": 2.5
+        }
+      ],
+      "ferme_le": "2026-12-30T23:59:00+01:00",
+      "source_resolution": "annonce officielle ukrainienne ou russe, reprise par l’AFP",
+      "pourquoi_incertain": "Kiev et Moscou ont annoncé un échange cette semaine, mais les chiffres diffèrent selon les sources et ce type d’opération est souvent reporté.",
+      "personnalites": [],
+      "camp_equilibre": "institution",
+      "resultat_attendu": "d’ici le 31"
+    },
+    {
+      "id": "2026-12-29-x7",
+      "contexte": "Gouvernement · 31 décembre",
+      "icone": "plane",
+      "question": "Le Premier ministre sera-t-il bien en Guyane le 31 décembre ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 1.12
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 5.5
+        }
+      ],
+      "ferme_le": "2026-12-30T20:00:00+01:00",
+      "source_resolution": "agenda officiel de Matignon",
+      "pourquoi_incertain": "Le déplacement est annoncé, mais un agenda peut toujours changer au dernier moment.",
+      "personnalites": [
+        "Sébastien Lecornu"
+      ],
+      "camp_equilibre": "institution",
+      "resultat_attendu": "d’ici le 31"
+    },
+    {
+      "id": "2026-12-29-x8",
+      "contexte": "Économie · jeudi 31",
+      "icone": "chart",
+      "question": "L’indice PMI de l’industrie française de décembre sera-t-il au-dessus de 50 ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Au-dessus de 50",
+          "cote": 2.3
+        },
+        {
+          "id": "non",
+          "label": "50 ou moins",
           "cote": 1.6
         }
       ],
-      "ferme_le": "2027-01-09T23:59:00+01:00",
-      "source_resolution": "Journal officiel (décret de nomination)",
-      "pourquoi_incertain": "Un remaniement est évoqué pour début janvier, mais Matignon affirme que rien n’est arrêté.",
+      "ferme_le": "2026-12-31T09:00:00+01:00",
+      "source_resolution": "S&P Global / HCOB, publication du 31 décembre",
+      "pourquoi_incertain": "Au-dessus de 50, l’activité de l’industrie progresse ; en dessous, elle recule.",
       "personnalites": [],
-      "camp_equilibre": "institution"
+      "camp_equilibre": "institution",
+      "resultat_attendu": "d’ici le 31"
     },
     {
-      "id": "2026-12-29-x11",
-      "contexte": "Présidentielle 2027",
-      "icone": "vote",
-      "question": "Un candidat déclaré se retirera-t-il de la course avant le 15 janvier ?",
+      "id": "2026-12-29-x1",
+      "contexte": "Vœux du 31 décembre · 20 h",
+      "icone": "tv",
+      "question": "Les derniers vœux d’Emmanuel Macron dureront-ils plus de 10 minutes ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Plus de 10 min",
+          "cote": 1.7
+        },
+        {
+          "id": "non",
+          "label": "10 min ou moins",
+          "cote": 2.1
+        }
+      ],
+      "ferme_le": "2026-12-31T19:55:00+01:00",
+      "source_resolution": "vidéo officielle sur elysee.fr",
+      "pourquoi_incertain": "Ses vœux pour 2026 avaient duré moins de 10 minutes, les plus courts depuis 2017. Ceux-ci seront les derniers de son mandat.",
+      "personnalites": [
+        "Emmanuel Macron"
+      ],
+      "camp_equilibre": "institution",
+      "resultat_attendu": "jeudi soir"
+    },
+    {
+      "id": "2026-12-29-x2",
+      "contexte": "Vœux du 31 décembre · 20 h",
+      "icone": "tv",
+      "question": "Le mot « présidentielle » sera-t-il prononcé dans les vœux ?",
       "options": [
         {
           "id": "oui",
           "label": "Oui",
-          "cote": 2.6
+          "cote": 1.5
         },
         {
           "id": "non",
           "label": "Non",
-          "cote": 1.45
+          "cote": 2.5
         }
       ],
-      "ferme_le": "2027-01-14T23:59:00+01:00",
-      "source_resolution": "annonce publique du candidat concerné",
-      "pourquoi_incertain": "Certains responsables appellent les candidats crédités de 2 ou 3 % à se retirer. Les parrainages doivent être déposés avant le 5 mars.",
-      "personnalites": [],
-      "camp_equilibre": "tous"
+      "ferme_le": "2026-12-31T19:55:00+01:00",
+      "source_resolution": "texte officiel sur elysee.fr",
+      "pourquoi_incertain": "Le scrutin a lieu dans moins de quatre mois et le président ne peut pas se représenter. Il peut l’évoquer… ou l’éviter soigneusement.",
+      "personnalites": [
+        "Emmanuel Macron"
+      ],
+      "camp_equilibre": "institution",
+      "resultat_attendu": "jeudi soir"
+    },
+    {
+      "id": "2026-12-29-x3",
+      "contexte": "Vœux du 31 décembre · 20 h",
+      "icone": "tv",
+      "question": "Un référendum sera-t-il annoncé pendant les vœux ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 6.0
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 1.12
+        }
+      ],
+      "ferme_le": "2026-12-31T19:55:00+01:00",
+      "source_resolution": "texte officiel sur elysee.fr",
+      "pourquoi_incertain": "Le 31 décembre 2024, il avait promis de consulter les Français sur de grands sujets. Cet engagement ne s’est pas concrétisé en 2025.",
+      "personnalites": [
+        "Emmanuel Macron"
+      ],
+      "camp_equilibre": "institution",
+      "resultat_attendu": "jeudi soir"
+    },
+    {
+      "id": "2026-12-29-x4",
+      "contexte": "Vœux du 31 décembre · 20 h",
+      "icone": "tv",
+      "question": "Le mot « Cuba » sera-t-il prononcé dans les vœux du président ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 1.9
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 1.8
+        }
+      ],
+      "ferme_le": "2026-12-31T19:55:00+01:00",
+      "source_resolution": "texte officiel sur elysee.fr",
+      "pourquoi_incertain": "Les frappes américaines et la rupture entre Cuba et Washington dominent l’actualité internationale, mais les vœux se concentrent souvent sur la France.",
+      "personnalites": [
+        "Emmanuel Macron"
+      ],
+      "camp_equilibre": "institution",
+      "resultat_attendu": "jeudi soir"
     }
   ],
   "longs": [
@@ -495,6 +580,46 @@
       "ferme_le": "2027-01-31T23:59:00+01:00",
       "source_resolution": "Eurostat",
       "pourquoi_incertain": "Eurostat publie le taux début mars. Il bouge souvent de 0,1 point d’un mois à l’autre."
+    },
+    {
+      "id": "2027-x10",
+      "question": "Un remaniement du gouvernement sera-t-il annoncé avant le 10 janvier ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 2.2
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 1.6
+        }
+      ],
+      "ferme_le": "2027-01-09T23:59:00+01:00",
+      "source_resolution": "Journal officiel (décret de nomination)",
+      "pourquoi_incertain": "Un remaniement est évoqué pour début janvier, mais Matignon affirme que rien n’est arrêté.",
+      "theme": "parlement"
+    },
+    {
+      "id": "2027-x11",
+      "question": "Un candidat déclaré se retirera-t-il de la course avant le 15 janvier ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 2.6
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 1.45
+        }
+      ],
+      "ferme_le": "2027-01-14T23:59:00+01:00",
+      "source_resolution": "annonce publique du candidat concerné",
+      "pourquoi_incertain": "Certains responsables appellent les candidats crédités de 2 ou 3 % à se retirer. Les parrainages doivent être déposés avant le 5 mars.",
+      "theme": "presidentielle"
     }
   ],
   "resultats": []
