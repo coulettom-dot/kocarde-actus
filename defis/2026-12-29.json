@@ -1,0 +1,313 @@
+{
+  "version": 1,
+  "date": "2026-12-29",
+  "genere_le": "2026-12-29T12:00:00+01:00",
+  "defi_du_jour": {
+    "id": "2026-12-29-jour",
+    "theme": "presidentielle",
+    "question": "Combien de candidats validés par le Conseil constitutionnel pour le 1er tour ?",
+    "options": [
+      {
+        "id": "a",
+        "label": "10 à 12",
+        "cote": 1.9
+      },
+      {
+        "id": "b",
+        "label": "13 à 15",
+        "cote": 2.4
+      },
+      {
+        "id": "c",
+        "label": "16 ou +",
+        "cote": 5.5
+      }
+    ],
+    "multiplicateur": 2,
+    "ferme_le": "2026-12-29T23:59:00+01:00",
+    "resolution_prevue": "mars 2027",
+    "source_resolution": "Conseil constitutionnel",
+    "pourquoi_incertain": "Il faut 500 parrainages d’élus d’au moins 30 départements, à déposer avant le 5 mars 2027 à 18 h. Depuis 2002, entre 10 et 16 candidats ont été validés.",
+    "personnalites": []
+  },
+  "express": [
+    {
+      "id": "2026-12-29-x1",
+      "contexte": "Vœux du 31 décembre · 20 h",
+      "icone": "tv",
+      "question": "Les derniers vœux d’Emmanuel Macron dureront-ils plus de 10 minutes ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Plus de 10 min",
+          "cote": 1.7
+        },
+        {
+          "id": "non",
+          "label": "10 min ou moins",
+          "cote": 2.1
+        }
+      ],
+      "ferme_le": "2026-12-31T19:55:00+01:00",
+      "source_resolution": "vidéo officielle sur elysee.fr",
+      "pourquoi_incertain": "Ses vœux pour 2026 avaient duré moins de 10 minutes, les plus courts depuis 2017. Ceux-ci seront les derniers de son mandat.",
+      "personnalites": [
+        "Emmanuel Macron"
+      ],
+      "camp_equilibre": "institution"
+    },
+    {
+      "id": "2026-12-29-x2",
+      "contexte": "Vœux du 31 décembre · 20 h",
+      "icone": "tv",
+      "question": "Le mot « présidentielle » sera-t-il prononcé dans les vœux ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 1.5
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 2.5
+        }
+      ],
+      "ferme_le": "2026-12-31T19:55:00+01:00",
+      "source_resolution": "texte officiel sur elysee.fr",
+      "pourquoi_incertain": "Le scrutin a lieu dans moins de quatre mois et le président ne peut pas se représenter. Il peut l’évoquer… ou l’éviter soigneusement.",
+      "personnalites": [
+        "Emmanuel Macron"
+      ],
+      "camp_equilibre": "institution"
+    },
+    {
+      "id": "2026-12-29-x3",
+      "contexte": "Vœux du 31 décembre · 20 h",
+      "icone": "tv",
+      "question": "Un référendum sera-t-il annoncé pendant les vœux ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 6.0
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 1.12
+        }
+      ],
+      "ferme_le": "2026-12-31T19:55:00+01:00",
+      "source_resolution": "texte officiel sur elysee.fr",
+      "pourquoi_incertain": "Le 31 décembre 2024, il avait promis de consulter les Français sur de grands sujets. Cet engagement ne s’est pas concrétisé en 2025.",
+      "personnalites": [
+        "Emmanuel Macron"
+      ],
+      "camp_equilibre": "institution"
+    }
+  ],
+  "longs": [
+    {
+      "id": "2027-participation-t1",
+      "theme": "presidentielle",
+      "question": "Participation au 1er tour ?",
+      "options": [
+        {
+          "id": "a",
+          "label": "− de 72 %",
+          "cote": 2.4
+        },
+        {
+          "id": "b",
+          "label": "72 à 78 %",
+          "cote": 1.85
+        },
+        {
+          "id": "c",
+          "label": "+ de 78 %",
+          "cote": 3.1
+        }
+      ],
+      "ferme_le": "2027-04-09T18:00:00+02:00",
+      "source_resolution": "ministère de l’Intérieur",
+      "pourquoi_incertain": "Depuis 2002, la participation au 1er tour a varié de 72 % (2002) à 84 % (2007). En 2022, elle était de 74 %."
+    },
+    {
+      "id": "2027-abstention-t2",
+      "theme": "presidentielle",
+      "question": "Plus d’abstention au 2nd tour qu’au 1er ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 1.8
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 2.0
+        }
+      ],
+      "ferme_le": "2027-04-23T18:00:00+02:00",
+      "source_resolution": "ministère de l’Intérieur",
+      "pourquoi_incertain": "C’est arrivé en 2017 et en 2022, mais pas en 2007 ni en 2012."
+    },
+    {
+      "id": "2027-debat-t2",
+      "theme": "presidentielle",
+      "question": "Un débat télévisé d’entre-deux-tours aura-t-il lieu ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 1.15
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 5.5
+        }
+      ],
+      "ferme_le": "2027-04-23T18:00:00+02:00",
+      "source_resolution": "diffuseurs officiels",
+      "pourquoi_incertain": "Depuis 1974, un débat a eu lieu avant chaque 2nd tour, sauf en 2002."
+    },
+    {
+      "id": "2027-censure-avril",
+      "theme": "parlement",
+      "question": "Une motion de censure adoptée avant le 1er avril ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 4.0
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 1.25
+        }
+      ],
+      "ferme_le": "2027-03-31T12:00:00+02:00",
+      "source_resolution": "Assemblée nationale",
+      "pourquoi_incertain": "Il faut la majorité absolue des députés, soit 289 voix. Les dernières motions, en décembre sur les budgets, ont été rejetées."
+    },
+    {
+      "id": "2027-493-mars",
+      "theme": "parlement",
+      "question": "Le 49.3 sera-t-il utilisé avant la fin mars ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 2.3
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 1.6
+        }
+      ],
+      "ferme_le": "2027-03-31T12:00:00+02:00",
+      "source_resolution": "Journal officiel",
+      "pourquoi_incertain": "Le 49.3 fait adopter un texte sans vote, sauf si une motion de censure passe. Hors budgets, il ne peut servir qu’une fois par session."
+    },
+    {
+      "id": "2027-inflation-janv",
+      "theme": "economie",
+      "question": "Inflation de janvier au-dessus de 1 % sur un an ?",
+      "options": [
+        {
+          "id": "oui",
+          "label": "Oui",
+          "cote": 1.7
+        },
+        {
+          "id": "non",
+          "label": "Non",
+          "cote": 2.2
+        }
+      ],
+      "ferme_le": "2027-01-29T08:00:00+01:00",
+      "source_resolution": "Insee",
+      "pourquoi_incertain": "L’Insee publie une estimation provisoire fin janvier, puis le chiffre définitif mi-février. Les prix de l’énergie peuvent tout faire basculer."
+    },
+    {
+      "id": "2027-chomage-t4",
+      "theme": "economie",
+      "question": "Le chômage du 4e trimestre en hausse ?",
+      "options": [
+        {
+          "id": "hausse",
+          "label": "Hausse",
+          "cote": 2.1
+        },
+        {
+          "id": "stable",
+          "label": "Stable",
+          "cote": 2.4
+        },
+        {
+          "id": "baisse",
+          "label": "Baisse",
+          "cote": 3.2
+        }
+      ],
+      "ferme_le": "2027-02-10T08:00:00+01:00",
+      "source_resolution": "Insee",
+      "pourquoi_incertain": "L’Insee publie le taux du 4e trimestre mi-février. Il bouge souvent de 0,1 ou 0,2 point d’un trimestre à l’autre."
+    },
+    {
+      "id": "2027-bce-prochaine",
+      "theme": "europe",
+      "question": "La BCE baissera-t-elle ses taux à sa prochaine réunion ?",
+      "options": [
+        {
+          "id": "baisse",
+          "label": "Baisse",
+          "cote": 3.4
+        },
+        {
+          "id": "statu",
+          "label": "Statu quo",
+          "cote": 1.35
+        },
+        {
+          "id": "hausse",
+          "label": "Hausse",
+          "cote": 9.0
+        }
+      ],
+      "ferme_le": "veille de la réunion",
+      "source_resolution": "Banque centrale européenne",
+      "pourquoi_incertain": "Le conseil des gouverneurs de la BCE se réunit environ toutes les six semaines pour fixer les taux de la zone euro."
+    },
+    {
+      "id": "2027-chomage-ze-janv",
+      "theme": "europe",
+      "question": "Le chômage de la zone euro baisse en janvier ?",
+      "options": [
+        {
+          "id": "baisse",
+          "label": "Baisse",
+          "cote": 2.6
+        },
+        {
+          "id": "stable",
+          "label": "Stable",
+          "cote": 1.9
+        },
+        {
+          "id": "hausse",
+          "label": "Hausse",
+          "cote": 3.1
+        }
+      ],
+      "ferme_le": "2027-01-31T23:59:00+01:00",
+      "source_resolution": "Eurostat",
+      "pourquoi_incertain": "Eurostat publie le taux début mars. Il bouge souvent de 0,1 point d’un mois à l’autre."
+    }
+  ],
+  "resultats": []
+}
