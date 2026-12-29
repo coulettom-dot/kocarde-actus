@@ -1,0 +1,579 @@
+{
+ "date": "2026-12-29",
+ "chiffre_du_jour": {
+  "chiffre": "600",
+  "texte": "voyageurs environ sont restés bloqués une grande partie de la nuit dans un TGV tombé en panne près de Mâcon, entre lundi et mardi.",
+  "source": "France Bleu / ICI",
+  "url": "https://www.titrespresse.com/34490022603/marseille-fabio-marletta"
+ },
+ "sprint": {
+  "duree_totale_s": 100,
+  "nb_stories": 12,
+  "stories": [
+   {
+    "theme": "Politique",
+    "chiffre": "✂️",
+    "legende": "",
+    "titre": "Cuba coupe les ponts avec les États-Unis",
+    "texte": "Après les frappes américaines sur le port de La Havane, Cuba annonce la rupture de ses relations diplomatiques avec Washington. Les États-Unis, l’UE et le Royaume-Uni interdisent à leurs avions de survoler l’île.",
+    "et_alors": "Cuba demande une réunion d’urgence du Conseil de sécurité de l’ONU : la crise prend une dimension mondiale.",
+    "source": "franceinfo / Euronews",
+    "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-mardi-29-decembre-2026_8343839.html",
+    "mots_cles_photo": "Havana Cuba flag",
+    "pays": [
+     "CU",
+     "US"
+    ]
+   },
+   {
+    "theme": "Politique",
+    "chiffre": "31/12",
+    "legende": "à 20 h",
+    "titre": "Les derniers vœux d’Emmanuel Macron",
+    "texte": "Jeudi soir, le président présentera ses vœux aux Français pour la dernière fois de son mandat, à quelques mois de la présidentielle.",
+    "et_alors": "Il ne peut pas se représenter en 2027 : ces vœux auront un parfum de bilan.",
+    "source": "La Dépêche du Midi",
+    "url": "https://fr.headtopics.com/news/direct-presidentielle-2027-emmanuel-macron-va-presenter-91084986",
+    "mots_cles_photo": "Elysee palace night",
+    "pays": []
+   },
+   {
+    "theme": "Économie",
+    "chiffre": "173 000",
+    "legende": "étudiants concernés",
+    "titre": "APL ou avantage fiscal : il faudra choisir",
+    "texte": "Avec le budget adopté, des étudiants devront choisir à la rentrée 2027 entre leurs aides au logement et un avantage fiscal pour leurs parents. Ça concerne les foyers aux revenus moyens et élevés.",
+    "et_alors": "Les familles devront faire le calcul pour savoir quelle option leur rapporte le plus.",
+    "source": "franceinfo",
+    "url": "https://www.presse-evasion.fr/article/revue-presse-29-12-2026",
+    "mots_cles_photo": "student apartment keys",
+    "pays": []
+   },
+   {
+    "theme": "Économie",
+    "chiffre": "+8 à 9 %",
+    "legende": "sur l’assurance habitation",
+    "titre": "Les assurances vont coûter plus cher en 2027",
+    "texte": "Selon le comparateur Assurland, les tarifs de l’assurance habitation pourraient augmenter de 8 à 9 % en 2027, et ceux de l’assurance auto de 4,5 à 5 %.",
+    "et_alors": "Ce sont des estimations : chaque assureur fixe ses prix, il vaut la peine de comparer.",
+    "source": "BFM Business",
+    "url": "https://www.presse-evasion.fr/article/revue-presse-29-12-2026",
+    "mots_cles_photo": "house insurance documents",
+    "pays": []
+   },
+   {
+    "theme": "Sciences",
+    "chiffre": "354 kg",
+    "legende": "le poids de la pompe en panne",
+    "titre": "Réparation réussie dans l’espace",
+    "texte": "Lors d’une deuxième sortie dans l’espace, deux astronautes de la Station spatiale internationale ont réussi à dégager la pompe de refroidissement tombée en panne le 21 décembre.",
+    "et_alors": "La station avait un second circuit de refroidissement : l’équipage n’a jamais été en danger.",
+    "source": "AFP / La Libre",
+    "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/panne-sur-liss-sortie-spatiale-de-deux-astronautes-pour-une-reparation-BUCVDYQPEFEALCKX6VA63IXTZA/",
+    "mots_cles_photo": "astronaut spacewalk space station",
+    "pays": [
+     "US",
+     "CA"
+    ]
+   },
+   {
+    "theme": "Sciences",
+    "chiffre": "40 000 à 60 000",
+    "legende": "ans",
+    "titre": "Un enfant trouve un outil de Néandertal",
+    "texte": "En Angleterre, un garçon a gardé trois ans dans sa chambre un silex ramassé sur une plage. Des experts y ont reconnu un biface taillé par un Néandertalien.",
+    "et_alors": "Ce type d’outil est très rare dans cette région, et celui-ci est presque intact.",
+    "source": "Futura Sciences",
+    "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-garcon-garde-pendant-trois-ans-chambre-silex-ramasse-plage-anglaise-conservateur-musee-su-tout-suite-avait-taille-prf21-140282/",
+    "mots_cles_photo": "flint stone hand axe",
+    "pays": [
+     "GB"
+    ]
+   },
+   {
+    "theme": "Santé",
+    "chiffre": "32 %",
+    "legende": "des tests positifs à la grippe",
+    "titre": "La grippe au plus haut",
+    "texte": "La semaine dernière, près d’un prélèvement sur trois fait par les médecins du réseau Sentinelles était positif à la grippe. Toutes les régions de l’Hexagone sont en épidémie.",
+    "et_alors": "Le pic était attendu autour de Noël : se laver les mains et aérer restent les bons réflexes.",
+    "source": "Santé publique France / Le JMA",
+    "url": "https://www.lejma.fr/2026/12/29/covid-19-et-grippe-en-france-quelle-situation-a-la-fin-decembre-2026-les-infections-respiratoires-sous-surveillance-pendant-les-fetes/",
+    "mots_cles_photo": "flu thermometer tissue",
+    "pays": []
+   },
+   {
+    "theme": "Santé",
+    "chiffre": "🏥",
+    "legende": "",
+    "titre": "Les urgences sous tension après Noël",
+    "texte": "Santé publique France prévient que l’activité des urgences pourrait encore augmenter dans les deux semaines qui suivent Noël.",
+    "et_alors": "En cas de symptômes légers, mieux vaut appeler son médecin ou le 15 avant de se déplacer.",
+    "source": "Libnanews / Santé publique France",
+    "url": "https://france.libnanews.com/grippe-france-toutes-regions-epidemie-noel-2026/",
+    "mots_cles_photo": "hospital corridor",
+    "pays": []
+   },
+   {
+    "theme": "Culture",
+    "chiffre": "🧸",
+    "legende": "",
+    "titre": "Le Moyen Âge raconté en Playmobil",
+    "texte": "Le musée de l’Armée, aux Invalides, présente jusqu’au 3 janvier une exposition familiale qui raconte l’histoire du Moyen Âge avec des figurines Playmobil.",
+    "et_alors": "Une façon ludique de découvrir l’histoire pendant les vacances.",
+    "source": "Sortir à Paris",
+    "url": "https://www.sortiraparis.com/actualites/a-paris/guides/197762-que-faire-ce-mardi-29-decembre-2026-a-paris-les-sorties-du-jour",
+    "mots_cles_photo": "toy knights castle",
+    "pays": []
+   },
+   {
+    "theme": "Culture",
+    "chiffre": "🎬",
+    "legende": "",
+    "titre": "Le cinéma français et ses héritages maghrébins",
+    "texte": "Le Musée national de l’histoire de l’immigration consacre une exposition à la place des artistes venus du Maghreb dans l’histoire du cinéma français.",
+    "et_alors": "Elle rappelle combien de films et d’acteurs populaires sont liés à cette histoire.",
+    "source": "Expo.paris",
+    "url": "https://expo.paris/expositions-paris-cette-semaine",
+    "mots_cles_photo": "cinema film reel",
+    "pays": []
+   },
+   {
+    "theme": "Sport",
+    "chiffre": "🏀",
+    "legende": "",
+    "titre": "Rudy Gobert porte les Wolves",
+    "texte": "En NBA, le pivot français a réussi un double-double (au moins 10 points et 10 rebonds) et aidé Minnesota à gagner.",
+    "et_alors": "Gobert reste l’un des meilleurs défenseurs de la ligue et un pilier de l’équipe de France.",
+    "source": "Orange Sports",
+    "url": "https://sports.orange.fr/",
+    "mots_cles_photo": "basketball dunk arena",
+    "pays": [
+     "US"
+    ]
+   },
+   {
+    "theme": "Sport",
+    "chiffre": "2e",
+    "legende": "défaite de suite",
+    "titre": "L’ASVEL en difficulté",
+    "texte": "En Betclic Élite, l’ASVEL s’est inclinée lundi à Chalon-sur-Saône et enchaîne une deuxième défaite d’affilée en championnat.",
+    "et_alors": "Le club de Villeurbanne, habitué au haut du classement, traverse une période compliquée.",
+    "source": "Orange Sports",
+    "url": "https://sports.orange.fr/",
+    "mots_cles_photo": "basketball arena",
+    "pays": []
+   }
+  ]
+ },
+ "pres_de_chez_toi": {
+  "villes": {
+   "paris": [
+    {
+     "rubrique": "Transports",
+     "badge": "🎫",
+     "titre": "Le pass Navigo passe à 93,40 €",
+     "quand": "Au 1er janvier 2027",
+     "ou": "Toute l’Île-de-France",
+     "lat": null,
+     "lng": null,
+     "texte": "Les prix des transports augmentent de 2,8 % en moyenne.",
+     "points": [
+      "Le Navigo semaine passe à 33,40 €.",
+      "Le ticket métro-RER passe de 2,55 € à 2,60 €."
+     ],
+     "source": "Bonjour RATP / Île-de-France Mobilités",
+     "url": "https://www.bonjour-ratp.fr/actualites/articles/tarifs-forfaits-navigo-tickets-2027/"
+    },
+    {
+     "rubrique": "Transports",
+     "badge": "🎟",
+     "titre": "Vieux tickets carton : échange jusqu’au 14 janvier",
+     "quand": "Jusqu’au jeudi 14 janvier 2027",
+     "ou": "Guichets des gares et stations",
+     "lat": null,
+     "lng": null,
+     "texte": "Le ticket en carton a disparu mi-décembre.",
+     "points": [
+      "Les gares les échangent contre des tickets chargés sur un passe Navigo Easy."
+     ],
+     "source": "Médiaterranée",
+     "url": "https://www.mediaterranee.com/2772026-combien-coutent-le-navigo-et-le-ticket-de-metro-au-1er-janvier-2027.html"
+    },
+    {
+     "rubrique": "Sorties",
+     "badge": "🌊",
+     "titre": "Dernière ligne droite pour « La naissance des vagues »",
+     "quand": "Fin de l’exposition imminente",
+     "ou": "Conciergerie (1er)",
+     "lat": 48.856,
+     "lng": 2.3455,
+     "texte": "Un mobile géant à admirer avant la fermeture de l’exposition.",
+     "points": [
+      "Pense à réserver en période de vacances."
+     ],
+     "source": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/guides/360006-que-faire-a-paris-aujourd-hui-mardi-29-decembre-2026-les-sorties-du-jour"
+    },
+    {
+     "rubrique": "Sorties",
+     "badge": "🧸",
+     "titre": "Les Playmobil au musée de l’Armée",
+     "quand": "Jusqu’au dimanche 3 janvier",
+     "ou": "Hôtel des Invalides (7e)",
+     "lat": 48.8556,
+     "lng": 2.3126,
+     "texte": "Le Moyen Âge raconté en figurines, pour toute la famille.",
+     "points": [
+      "Exposition familiale et ludique."
+     ],
+     "source": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/actualites/a-paris/guides/197762-que-faire-ce-mardi-29-decembre-2026-a-paris-les-sorties-du-jour"
+    }
+   ],
+   "montpellier": [
+    {
+     "rubrique": "Ma ville",
+     "badge": "🎁",
+     "titre": "100 cadeaux vides devant la préfecture",
+     "quand": "Mardi 29 décembre, 9 h 30",
+     "ou": "Préfecture de l’Hérault",
+     "lat": 43.6114,
+     "lng": 3.876,
+     "texte": "Les commerçants du centre-ville ont remis plus de 100 cadeaux vides à la préfète.",
+     "points": [
+      "Ils dénoncent un mois de décembre très en dessous de leurs attentes."
+     ],
+     "source": "France 3 Occitanie",
+     "url": "https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/des-magasins-desesperement-vides-comme-les-cadeaux-remis-a-la-prefete-par-les-commercants-en-detresse-de-ce-centre-ville-apres-un-mois-de-decembre-catastrophique-3472679.html"
+    },
+    {
+     "rubrique": "Ma ville",
+     "badge": "🩸",
+     "titre": "Collecte de sang aujourd’hui",
+     "quand": "Mardi 29 décembre, 12 h – 17 h 30",
+     "ou": "Hôtel de Métropole, salle Pelloutier",
+     "lat": 43.6033,
+     "lng": 3.8981,
+     "texte": "L’Établissement français du sang organise une collecte.",
+     "points": [
+      "Sur rendez-vous ou directement sur place."
+     ],
+     "source": "En Commun – Montpellier",
+     "url": "https://encommun.montpellier.fr/"
+    },
+    {
+     "rubrique": "Sorties",
+     "badge": "🏓",
+     "titre": "La Coupe du monde de tennis de table arrive",
+     "quand": "Du 29 mars au 4 avril 2027",
+     "ou": "Sud de France Arena",
+     "lat": 43.5714,
+     "lng": 3.9442,
+     "texte": "Montpellier accueillera la Coupe du monde individuelle ITTF.",
+     "points": [
+      "La salle reçoit déjà chaque année le WTT Champions."
+     ],
+     "source": "En Commun – Montpellier",
+     "url": "https://encommun.montpellier.fr/"
+    }
+   ]
+  },
+  "departements": {
+   "75": [
+    {
+     "rubrique": "Transports",
+     "badge": "💶",
+     "titre": "L’amende pour Navigo non validé baisse",
+     "quand": "À partir du 1er janvier 2027",
+     "ou": "Métro et RER A et B",
+     "lat": null,
+     "lng": null,
+     "texte": "Un abonné qui n’a pas validé son passe paiera 15 € au lieu de 70 €.",
+     "points": [
+      "Il faut quand même valider à chaque trajet."
+     ],
+     "source": "Selectra",
+     "url": "https://selectra.info/finance/actualites/marche/navigo-amende-non-validation-divisee-1er-janvier"
+    }
+   ],
+   "34": [
+    {
+     "rubrique": "Ma ville",
+     "badge": "🏠",
+     "titre": "Moins de cambriolages à Montpellier",
+     "quand": "Bilan 2026",
+     "ou": "Montpellier et Hérault",
+     "lat": null,
+     "lng": null,
+     "texte": "Les cambriolages ont baissé de 39 % à Montpellier par rapport à 2016.",
+     "points": [
+      "Le classement compare les communes de l’Hérault."
+     ],
+     "source": "Tout Montpellier",
+     "url": "https://toutmontpellier.fr/actualites/societe"
+    }
+   ]
+  }
+ },
+ "sourire": {
+  "bonnes_nouvelles": [
+   {
+    "categorie": "Espace",
+    "lieu": "Station spatiale internationale",
+    "titre": "Mission réparation réussie",
+    "texte": "Deux astronautes ont dégagé la pompe en panne de l’ISS lors d’une sortie dans l’espace, le 27 décembre.",
+    "source": "AFP / La Libre",
+    "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/panne-sur-liss-sortie-spatiale-de-deux-astronautes-pour-une-reparation-BUCVDYQPEFEALCKX6VA63IXTZA/",
+    "mots_cles_photo": "astronaut spacewalk"
+   },
+   {
+    "categorie": "Science",
+    "lieu": "Angleterre",
+    "titre": "Un trésor préhistorique dans une chambre d’enfant",
+    "texte": "Un garçon a découvert que le caillou qu’il gardait depuis trois ans était un outil taillé par Néandertal.",
+    "source": "Futura Sciences",
+    "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-garcon-garde-pendant-trois-ans-chambre-silex-ramasse-plage-anglaise-conservateur-musee-su-tout-suite-avait-taille-prf21-140282/",
+    "mots_cles_photo": "flint hand axe"
+   },
+   {
+    "categorie": "Animaux",
+    "lieu": "Royaume-Uni",
+    "titre": "Des triplés chez les loutres géantes",
+    "texte": "Le zoo de Chester célèbre la naissance de trois loutres géantes, une espèce dont il resterait moins de 5 000 individus dans la nature.",
+    "source": "Yahoo News UK",
+    "url": "https://uk.news.yahoo.com/six-chester-zoo-births-2026-060000912.html",
+    "mots_cles_photo": "giant otter"
+   },
+   {
+    "categorie": "Animaux",
+    "lieu": "Pays-Bas",
+    "titre": "Sept bébés capybaras d’un coup",
+    "texte": "Au zoo Artis d’Amsterdam, une maman capybara a donné naissance à sept petits, une portée très rare.",
+    "source": "JHM Blogs",
+    "url": "https://jhm-blogs.fr/7-capybaras-nes-dun-seul-coup-au-zoo-damsterdam-un-evenement-tres-rare-mais-ils-vivront-en-captivite/",
+    "mots_cles_photo": "capybara babies"
+   },
+   {
+    "categorie": "Nature",
+    "lieu": "France",
+    "titre": "Une nouvelle gorille à Beauval",
+    "texte": "La jeune Ayana a rejoint le groupe des gorilles du ZooParc de Beauval, qui participe à des programmes de sauvegarde.",
+    "source": "ZooParc de Beauval",
+    "url": "https://www.zoobeauval.com/zooparc/actualites-et-naissances-des-animaux",
+    "mots_cles_photo": "gorilla family"
+   }
+  ]
+ },
+ "vu_par_les_medias": {
+  "sujets": [
+   {
+    "titre": "Les frappes américaines sur Cuba",
+    "faits_communs": [
+     "Les États-Unis ont frappé des installations militaires du port de La Havane.",
+     "Cuba annonce rompre ses relations diplomatiques avec Washington.",
+     "En France, les candidats à la présidentielle qui ont réagi condamnent ces frappes."
+    ],
+    "medias": [
+     {
+      "media": "franceinfo",
+      "type": "Média public",
+      "angle": "Politique",
+      "resume": "Insiste sur l’unanimité des candidats à la présidentielle, de gauche comme de droite, contre l’attaque.",
+      "url": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html"
+     },
+     {
+      "media": "Le JDD",
+      "type": "Hebdomadaire",
+      "angle": "Politique",
+      "resume": "Met l’accent sur les réactions de la gauche, et rappelle le soutien affiché de LFI au régime cubain.",
+      "url": "https://lejdd.fr/politique/de-glucksmann-a-lfi-la-gauche-condamne-les-frappes-americaines-sur-cuba-192399"
+     },
+     {
+      "media": "Ouest-France",
+      "type": "Quotidien régional",
+      "angle": "Institutions",
+      "resume": "Souligne que la condamnation va de Jean-Luc Mélenchon à Marine Le Pen, au nom du droit international.",
+      "url": "https://www.ouest-france.fr/elections/presidentielle/cuba-lattaque-americaine-unanimement-condamnee-par-les-candidats-a-la-presidentielle-francaise-2027-de-melenchon-a-le-pen-7643d9be-02b2-11f2-8655-5e6c9321deed"
+     },
+     {
+      "media": "Euronews",
+      "type": "Chaîne européenne",
+      "angle": "International",
+      "resume": "Présente la rupture des relations diplomatiques annoncée par La Havane comme la conséquence directe des frappes.",
+      "url": "https://fr.euronews.com/video/2026/12/29/linfo-du-jour-29-decembre-2026-matin"
+     }
+    ]
+   },
+   {
+    "titre": "Les derniers vœux d’Emmanuel Macron",
+    "faits_communs": [
+     "Emmanuel Macron présentera ses vœux aux Français le 31 décembre.",
+     "Ce seront les derniers de son mandat, avant la présidentielle d’avril 2027.",
+     "Ses vœux pour 2026 avaient été les plus courts depuis 2017."
+    ],
+    "medias": [
+     {
+      "media": "Parlons Politique",
+      "type": "Site d’info politique",
+      "angle": "Bilan",
+      "resume": "Voit dans ces vœux l’occasion pour le président de défendre près de dix ans au pouvoir.",
+      "url": "https://www.parlons-politique.fr/elections/apres-dix-ans-a-lelysee-emmanuel-macron-veut-defendre-son-bilan-avant-une-presidentielle-qui-decidera-de-son-heritage_33663/"
+     },
+     {
+      "media": "La Dépêche du Midi",
+      "type": "Quotidien régional",
+      "angle": "Politique",
+      "resume": "Place l’allocution dans le suivi au jour le jour de la campagne présidentielle.",
+      "url": "https://fr.headtopics.com/news/direct-presidentielle-2027-emmanuel-macron-va-presenter-91084986"
+     },
+     {
+      "media": "Brut",
+      "type": "Média en ligne",
+      "angle": "Contexte",
+      "resume": "Rappelle que les vœux de l’an dernier avaient duré moins de dix minutes, un record de brièveté.",
+      "url": "https://www.brut.media/fr/articles/france/politique/ce-qua-dit-emmanuel-macron-lors-de-ses-voeux"
+     },
+     {
+      "media": "Stéphane Larue (site TV)",
+      "type": "Site télé",
+      "angle": "Pratique",
+      "resume": "Donne les repères pratiques : horaire, chaînes de diffusion et replay.",
+      "url": "https://stephanelarue.com/voeux-d-emmanuel-macron-l-allocution-est-attendue-jeudi-31-decembre-a-20-h/"
+     }
+    ]
+   },
+   {
+    "titre": "La grippe pendant les fêtes",
+    "faits_communs": [
+     "Toutes les régions de l’Hexagone sont en épidémie de grippe.",
+     "Le virus A(H1N1) est le plus présent.",
+     "Le pic était attendu autour de Noël."
+    ],
+    "medias": [
+     {
+      "media": "Le JMA",
+      "type": "Journal en ligne",
+      "angle": "Santé",
+      "resume": "Fait le point chiffré sur les virus de l’hiver et rappelle la différence entre circulation et épidémie.",
+      "url": "https://www.lejma.fr/2026/12/29/covid-19-et-grippe-en-france-quelle-situation-a-la-fin-decembre-2026-les-infections-respiratoires-sous-surveillance-pendant-les-fetes/"
+     },
+     {
+      "media": "Libnanews",
+      "type": "Site d’info",
+      "angle": "Hôpital",
+      "resume": "Met l’accent sur la pression attendue aux urgences dans les deux semaines après Noël.",
+      "url": "https://france.libnanews.com/grippe-france-toutes-regions-epidemie-noel-2026/"
+     },
+     {
+      "media": "Pharmactu",
+      "type": "Presse santé",
+      "angle": "Suivi",
+      "resume": "Retrace semaine par semaine l’arrivée de l’épidémie dans chaque région.",
+      "url": "https://pharmactu.fr/articles/grippe-epidemie-2026-2027-point-semaine-par-semaine"
+     },
+     {
+      "media": "Elsan",
+      "type": "Groupe de cliniques",
+      "angle": "Prévention",
+      "resume": "Explique quand le pic devrait arriver et compare la grippe au Covid, qui se stabilise.",
+      "url": "https://www.elsan.care/fr/nos-actualites/covid-19-point-epidemie"
+     }
+    ]
+   }
+  ]
+ },
+ "pour_y_voir_clair": {
+  "question": "C’est quoi rompre les relations diplomatiques ?",
+  "lien_actu": "Cuba vient d’annoncer la rupture de ses relations diplomatiques avec les États-Unis après les frappes américaines.",
+  "en_une_phrase": "C’est quand deux pays décident de ne plus se parler officiellement : ils ferment leurs ambassades et rappellent leurs diplomates.",
+  "etapes": [
+   {
+    "titre": "1. En temps normal",
+    "texte": "Chaque pays a une ambassade chez l’autre pour discuter, négocier et aider ses citoyens sur place."
+   },
+   {
+    "titre": "2. La rupture",
+    "texte": "Un pays annonce qu’il coupe ces liens : les ambassadeurs rentrent chez eux et les ambassades ferment."
+   },
+   {
+    "titre": "3. Ce qui reste",
+    "texte": "Souvent, un pays ami accepte de représenter les intérêts de chacun pour garder un minimum de contact."
+   },
+   {
+    "titre": "4. Et ensuite ?",
+    "texte": "Une rupture n’est pas une déclaration de guerre, et les relations peuvent être rétablies plus tard."
+   }
+  ],
+  "pour": "Bon à savoir : les règles des relations entre ambassades sont fixées par la Convention de Vienne de 1961.",
+  "contre": "Bon à savoir : rompre les relations rend plus difficile de régler une crise par la discussion.",
+  "bon_a_savoir": "Cuba et les États-Unis avaient déjà rompu leurs relations en 1961, avant de les rétablir en 2015.",
+  "sources": [
+   "https://fr.wikipedia.org/wiki/Convention_de_Vienne_sur_les_relations_diplomatiques",
+   "https://fr.wikipedia.org/wiki/Relations_entre_Cuba_et_les_%C3%89tats-Unis",
+   "https://fr.euronews.com/video/2026/12/29/linfo-du-jour-29-decembre-2026-matin"
+  ]
+ },
+ "info_ou_intox": {
+  "affirmations": [
+   {
+    "categorie": "Élections",
+    "affirmation": "L’État verse un million d’euros à chaque candidat à la présidentielle.",
+    "est_vrai": false,
+    "explication": "Faux : l’État ne donne pas d’argent aux candidats. Il rembourse une partie des dépenses de campagne réellement faites, selon le score obtenu.",
+    "verifie_par": "AFP Factuel",
+    "url_verif": "https://b.al1h.net/2026/12/25/leveil-tech-n15-semaine-du-18-au-25-decembre-2026/",
+    "description_visuel": null,
+    "image": null
+   },
+   {
+    "categorie": "International",
+    "affirmation": "Une vidéo montre Donald Trump en train de faire un discours au G20.",
+    "est_vrai": false,
+    "explication": "Faux : la vidéo est un montage qui mélange deux moments du sommet. La vidéo officielle de la Maison Blanche ne correspond pas.",
+    "verifie_par": "AFP Factuel",
+    "url_verif": "https://b.al1h.net/2026/12/25/leveil-tech-n15-semaine-du-18-au-25-decembre-2026/",
+    "description_visuel": "Une vidéo d’un discours avec des musiciens et un rideau en arrière-plan.",
+    "image": null
+   },
+   {
+    "categorie": "Médias",
+    "affirmation": "Une capture d’écran d’un article de la BBC annonce l’arrestation de l’acteur Tom Hanks.",
+    "est_vrai": false,
+    "explication": "Faux : cette capture a été fabriquée, la BBC n’a jamais publié cet article.",
+    "verifie_par": "AFP Factuel",
+    "url_verif": "https://defacto-observatoire.fr/",
+    "description_visuel": "Une capture d’écran imitant la page d’un site d’information.",
+    "image": null
+   },
+   {
+    "categorie": "Santé",
+    "affirmation": "Toutes les régions de l’Hexagone sont en épidémie de grippe.",
+    "est_vrai": true,
+    "explication": "Vrai : selon le bulletin de Santé publique France du 23 décembre, la Corse a rejoint les douze autres régions.",
+    "verifie_par": "Santé publique France",
+    "url_verif": "https://pharmactu.fr/articles/grippe-epidemie-2026-2027-point-semaine-par-semaine",
+    "description_visuel": null,
+    "image": null
+   },
+   {
+    "categorie": "Élections",
+    "affirmation": "Pour être candidat à la présidentielle, il faut 500 parrainages d’élus.",
+    "est_vrai": true,
+    "explication": "Vrai : il faut au moins 500 signatures d’élus venant d’au moins 30 départements, vérifiées par le Conseil constitutionnel.",
+    "verifie_par": "Conseil constitutionnel",
+    "url_verif": "https://www.conseil-constitutionnel.fr/",
+    "description_visuel": null,
+    "image": null
+   }
+  ]
+ },
+ "ce_jour_la": {
+  "annee": 1989,
+  "titre": "Václav Havel élu président de la Tchécoslovaquie",
+  "texte": "Le 29 décembre 1989, l’écrivain et ancien opposant Václav Havel est élu président, quelques semaines après la « révolution de velours ». C’est la fin du régime communiste dans le pays.",
+  "source": "Wikipédia",
+  "url": "https://fr.wikipedia.org/wiki/V%C3%A1clav_Havel"
+ },
+ "resume_semaine": null
+}
